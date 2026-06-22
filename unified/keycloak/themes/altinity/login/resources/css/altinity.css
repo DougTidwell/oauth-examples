@@ -1,0 +1,79 @@
+/*
+ * Altinity branding overrides for the Keycloak login page.
+ *
+ * This file is loaded after Keycloak's default login.css, so rules here
+ * take precedence. Inspect the login page in your browser's dev tools to
+ * find the exact selectors if you need to override anything not listed here.
+ *
+ * Altinity brand colours (adjust to match current brand guidelines):
+ *   Primary blue:   #1A6EBF
+ *   Dark navy:      #0D1F3C
+ *   Light grey bg:  #F5F7FA
+ */
+
+/* ── Page background ───────────────────────────────────────────────────────── */
+
+body {
+  background-color: #F5F7FA;
+}
+
+/* ── Header / logo area ────────────────────────────────────────────────────── */
+
+/*
+ * Replace the default Keycloak header text with the Altinity logo image.
+ * Drop your logo file into resources/img/altinity-logo.png (recommended
+ * size: 200×50 px, transparent background).
+ */
+#kc-header-wrapper {
+  /* Hide the default text */
+  color: transparent;
+  font-size: 0;
+
+  /* Show logo image instead */
+  background-image: url(../img/altinity-logo.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+
+  min-height: 60px;
+  margin-bottom: 16px;
+}
+
+/* ── Login card ────────────────────────────────────────────────────────────── */
+
+#kc-content {
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* ── Primary button (Log In) ───────────────────────────────────────────────── */
+
+.btn-primary {
+  background-color: #1A6EBF;
+  border-color: #1A6EBF;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: #0D1F3C;
+  border-color: #0D1F3C;
+}
+
+/* ── Links ─────────────────────────────────────────────────────────────────── */
+
+a {
+  color: #1A6EBF;
+}
+
+a:hover {
+  color: #0D1F3C;
+}
+
+/* ── Footer note (optional: add demo instructions below the login form) ─────── */
+/*
+ * Keycloak doesn't have a built-in footer slot in the default theme.
+ * If you want to add a "Forgot how to log out? Click here" note you'll
+ * need to override login.ftl (the Freemarker template) and add an element
+ * there. See the README for instructions.
+ */

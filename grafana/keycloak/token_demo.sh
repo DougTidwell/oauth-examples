@@ -83,12 +83,14 @@ run_query "raw.orders (admins)"  ok   "$(ch_jwt "$AMARA_TOKEN" 'SELECT count() F
 
 divider "helen — token auth (clickhouse-analysts)"
 HELEN_TOKEN=$(get_token helen helen)
+echo "  Token (truncated): ${HELEN_TOKEN:0:50}..."
 run_query "currentUser()"                    ok   "$(ch_jwt "$HELEN_TOKEN" 'SELECT currentUser()')"
 run_query "analytics.orders (analysts+)"     ok   "$(ch_jwt "$HELEN_TOKEN" 'SELECT count() FROM analytics.orders')"
 run_query "raw.orders (admins only)"         fail "$(ch_jwt "$HELEN_TOKEN" 'SELECT count() FROM raw.orders')"
 
 divider "mateo — token auth (clickhouse-readers)"
 MATEO_TOKEN=$(get_token mateo mateo)
+echo "  Token (truncated): ${MATEO_TOKEN:0:50}..."
 run_query "currentUser()"                        ok   "$(ch_jwt "$MATEO_TOKEN" 'SELECT currentUser()')"
 run_query "reports.monthly_revenue (readers+)"   ok   "$(ch_jwt "$MATEO_TOKEN" 'SELECT count() FROM reports.monthly_revenue')"
 run_query "analytics.orders (analysts+)"         fail "$(ch_jwt "$MATEO_TOKEN" 'SELECT count() FROM analytics.orders')"
@@ -97,7 +99,7 @@ run_query "analytics.orders (analysts+)"         fail "$(ch_jwt "$MATEO_TOKEN" '
 
 divider "priya — password auth (native ClickHouse user, reader_role only)"
 echo "  Priya exists in ClickHouse with IDENTIFIED BY 'priya'."
-echo "  His local grant: reader_role → reports.* only"
+echo "  Their local grant: reader_role → reports.* only"
 echo ""
 run_query "currentUser()"                      ok   "$(ch_pass priya priya 'SELECT currentUser()')"
 run_query "reports.monthly_revenue (granted)"  ok   "$(ch_pass priya priya 'SELECT count() FROM reports.monthly_revenue')"
@@ -105,6 +107,7 @@ run_query "analytics.orders (not granted)"     fail "$(ch_pass priya priya 'SELE
 
 divider "priya — token auth (Keycloak: clickhouse-analysts)"
 PRIYA_TOKEN=$(get_token priya priya)
+echo "  Token (truncated): ${PRIYA_TOKEN:0:50}..."
 echo "  Priya's Keycloak account is in clickhouse-analysts."
 echo "  Via --jwt, ClickHouse ignores the local user definition"
 echo "  and assigns roles from the JWT groups claim instead."
@@ -121,9 +124,11 @@ echo ""
 AMARA_HTTP=$(ch_http_jwt "$AMARA_TOKEN" "SELECT currentUser()")
 HELEN_HTTP=$(ch_http_jwt "$HELEN_TOKEN" "SELECT currentUser()")
 MATEO_HTTP=$(ch_http_jwt "$MATEO_TOKEN" "SELECT currentUser()")
+PRIYA_HTTP=$(ch_http_jwt "$PRIYA_TOKEN" "SELECT currentUser()")
 ok "amara via HTTP: $AMARA_HTTP"
-ok "helen   via HTTP: $HELEN_HTTP"
+ok "helen via HTTP: $HELEN_HTTP"
 ok "mateo via HTTP: $MATEO_HTTP"
+ok "priya via HTTP: $PRIYA_HTTP"
 
 # ── Summary ───────────────────────────────────────────────────────────────────
 

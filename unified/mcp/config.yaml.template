@@ -1,0 +1,42 @@
+# Altinity MCP Server — OAuth forward mode
+#
+# The MCP server does NOT validate tokens itself. It requires only that
+# a Bearer token is present, then forwards it to ClickHouse via the
+# Authorization header. ClickHouse validates the token against Keycloak
+# using token_processors and assigns roles from the groups claim.
+#
+# This means the same Keycloak users, groups, and ClickHouse roles that
+# control Grafana dashboard access also control what an LLM can query.
+
+clickhouse:
+  host: "clickhouse"
+  port: 8123
+  protocol: http
+
+server:
+  transport: http
+  address: "0.0.0.0"
+  port: 8081
+
+  oauth:
+    enabled: true
+    mode: "forward"
+
+    # Used to sign stateless OAuth artifacts (auth codes, client registrations).
+    # Change this to a random secret in any non-demo environment.
+    signing_secret: "${MCP_SIGNING_SECRET}"
+
+    # Keycloak issuer — must match the iss claim in tokens.
+    # Uses localhost because this URL is used for token validation from
+    # the MCP server process, which runs inside Docker but whose tokens
+    # are obtained by clients via localhost:8080.
+    issuer: "${MCP_HOST}"
+
+    # Where the MCP server is reachable from a browser (for OAuth redirects).
+    # Claude Desktop hits this URL when completing the login flow.
+    public_auth_server_url: "${MCP_HOST}"
+    public_resource_url: "${MCP_HOST}"
+
+    client_id: "mcp-client"
+    client_secret: "${MCP_CLIENT_SECRET}"
+    scopes: ["openid", "email", "profile"]

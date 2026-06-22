@@ -1,0 +1,224 @@
+{
+  "realm": "grafana",
+  "enabled": true,
+  "loginTheme": "altinity",
+  "sslRequired": "none",
+  "registrationAllowed": false,
+  "loginWithEmailAllowed": true,
+  "duplicateEmailsAllowed": false,
+  "resetPasswordAllowed": false,
+  "editUsernameAllowed": false,
+  "bruteForceProtected": false,
+  "accessTokenLifespan": 900,
+  "ssoSessionMaxLifespan": 36000,
+  "groups": [
+    {
+      "name": "clickhouse-admins",
+      "path": "/clickhouse-admins"
+    },
+    {
+      "name": "clickhouse-analysts",
+      "path": "/clickhouse-analysts"
+    },
+    {
+      "name": "clickhouse-readers",
+      "path": "/clickhouse-readers"
+    },
+    {
+      "name": "grafana-admins",
+      "path": "/grafana-admins"
+    },
+    {
+      "name": "grafana-editors",
+      "path": "/grafana-editors"
+    },
+    {
+      "name": "grafana-viewers",
+      "path": "/grafana-viewers"
+    }
+  ],
+  "users": [
+    {
+      "username": "amara",
+      "email": "amara@example.com",
+      "firstName": "Amara",
+      "lastName": "Admin",
+      "enabled": true,
+      "credentials": [
+        {
+          "type": "password",
+          "value": "amara",
+          "temporary": false
+        }
+      ],
+      "groups": [
+        "/clickhouse-admins",
+        "/grafana-admins"
+      ]
+    },
+    {
+      "username": "helen",
+      "email": "helen@example.com",
+      "firstName": "Helen",
+      "lastName": "Analyst",
+      "enabled": true,
+      "credentials": [
+        {
+          "type": "password",
+          "value": "helen",
+          "temporary": false
+        }
+      ],
+      "groups": [
+        "/clickhouse-analysts",
+        "/grafana-editors"
+      ]
+    },
+    {
+      "username": "mateo",
+      "email": "mateo@example.com",
+      "firstName": "Mateo",
+      "lastName": "Reader",
+      "enabled": true,
+      "credentials": [
+        {
+          "type": "password",
+          "value": "mateo",
+          "temporary": false
+        }
+      ],
+      "groups": [
+        "/clickhouse-readers",
+        "/grafana-viewers"
+      ]
+    },
+    {
+      "username": "demo",
+      "email": "demo@example.com",
+      "firstName": "Demo",
+      "lastName": "User",
+      "enabled": true,
+      "credentials": [
+        {
+          "type": "password",
+          "value": "demo",
+          "temporary": false
+        }
+      ],
+      "groups": [
+        "/clickhouse-admins",
+        "/grafana-admins"
+      ]
+    },
+    {
+      "username": "priya",
+      "email": "priya@example.com",
+      "firstName": "Priya",
+      "lastName": "Native",
+      "enabled": true,
+      "credentials": [
+        {
+          "type": "password",
+          "value": "priya",
+          "temporary": false
+        }
+      ],
+      "groups": [
+        "/clickhouse-analysts",
+        "/grafana-editors"
+      ]
+    }
+  ],
+  "clients": [
+    {
+      "clientId": "grafana-client",
+      "enabled": true,
+      "publicClient": false,
+      "secret": "${GRAFANA_CLIENT_SECRET}",
+      "redirectUris": [
+        "${GRAFANA_HOST}/*"
+      ],
+      "webOrigins": [
+        "${GRAFANA_HOST}"
+      ],
+      "standardFlowEnabled": true,
+      "directAccessGrantsEnabled": true,
+      "protocol": "openid-connect",
+      "protocolMappers": [
+        {
+          "name": "groups",
+          "protocol": "openid-connect",
+          "protocolMapper": "oidc-group-membership-mapper",
+          "consentRequired": false,
+          "config": {
+            "full.path": "false",
+            "id.token.claim": "true",
+            "access.token.claim": "true",
+            "claim.name": "groups",
+            "userinfo.token.claim": "true"
+          }
+        }
+      ]
+    },
+    {
+      "clientId": "webapp-client",
+      "enabled": true,
+      "publicClient": false,
+      "secret": "${WEBAPP_CLIENT_SECRET}",
+      "redirectUris": [
+        "${WEBAPP_HOST}/*"
+      ],
+      "webOrigins": [
+        "${WEBAPP_HOST}"
+      ],
+      "standardFlowEnabled": true,
+      "directAccessGrantsEnabled": true,
+      "protocol": "openid-connect",
+      "protocolMappers": [
+        {
+          "name": "groups",
+          "protocol": "openid-connect",
+          "protocolMapper": "oidc-group-membership-mapper",
+          "consentRequired": false,
+          "config": {
+            "full.path": "false",
+            "id.token.claim": "true",
+            "access.token.claim": "true",
+            "claim.name": "groups",
+            "userinfo.token.claim": "true"
+          }
+        }
+      ]
+    },
+    {
+      "clientId": "mcp-client",
+      "enabled": true,
+      "publicClient": false,
+      "secret": "${MCP_CLIENT_SECRET}",
+      "redirectUris": [
+        "${MCP_HOST}"
+      ],
+      "webOrigins": [
+        "${MCP_HOST}"
+      ],
+      "standardFlowEnabled": true,
+      "directAccessGrantsEnabled": false,
+      "protocol": "openid-connect",
+      "protocolMappers": [
+        {
+          "name": "groups",
+          "protocol": "openid-connect",
+          "protocolMapper": "oidc-group-membership-mapper",
+          "consentRequired": false,
+          "config": {
+            "full.path": "false",
+            "id.token.claim": "true",
+            "access.token.claim": "true",
+            "claim.name": "groups",
+            "userinfo.token.claim": "true"
+          }
+        }
+      ]
+    }
+  ]
+}
