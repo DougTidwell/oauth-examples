@@ -11,7 +11,6 @@
                  Without jwks_uri, ClickHouse always calls userinfo_endpoint to
                  validate, which works regardless of how the token was obtained. -->
             <token_cache_lifetime>60</token_cache_lifetime>
-            <username_claim>preferred_username</username_claim>
         </keycloak>
     </token_processors>
     <user_directories>

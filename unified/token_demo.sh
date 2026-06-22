@@ -122,7 +122,7 @@ AMARA_HTTP=$(ch_http_jwt "$AMARA_TOKEN" "SELECT currentUser()")
 HELEN_HTTP=$(ch_http_jwt "$HELEN_TOKEN" "SELECT currentUser()")
 MATEO_HTTP=$(ch_http_jwt "$MATEO_TOKEN" "SELECT currentUser()")
 ok "amara via HTTP: $AMARA_HTTP"
-ok "helen   via HTTP: $HELEN_HTTP"
+ok "helen via HTTP: $HELEN_HTTP"
 ok "mateo via HTTP: $MATEO_HTTP"
 
 # ── Summary ───────────────────────────────────────────────────────────────────
