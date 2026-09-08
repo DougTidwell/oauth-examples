@@ -4,3 +4,5 @@
 # Generated at startup from templates by the init-config container
 keycloak/grafana-realm.json
 mcp/config.yaml
+clickhouse/sql_browser/sql-config.json
+

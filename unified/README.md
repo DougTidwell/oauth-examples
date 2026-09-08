@@ -98,7 +98,7 @@ the Priya contrast (password vs token access).
 ```
 Keycloak group          roles_transform      ClickHouse role         Access
 ──────────────────────  ───────────────────  ──────────────────────  ──────────────────────
-clickhouse-readers   →  clickhouse_readers → reader_role          →  reports.* only
+clickhouse-readers   →  clickhouse_readers           →  reports.* only
 clickhouse-analysts  →  clickhouse_analysts→ analytics + reports  →  analytics.* + reports.*
 clickhouse-admins    →  clickhouse_admins  → everything           →  raw.* + analytics.* + reports.*
 ```

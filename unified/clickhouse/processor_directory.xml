@@ -11,13 +11,14 @@
                  Without jwks_uri, ClickHouse always calls userinfo_endpoint to
                  validate, which works regardless of how the token was obtained. -->
             <token_cache_lifetime>60</token_cache_lifetime>
+            <username_claim>email</username_claim>
         </keycloak>
     </token_processors>
     <user_directories>
         <token>
             <processor>keycloak</processor>
             <common_roles>
-                <reader_role />
+                <clickhouse_readers />
             </common_roles>
             <roles_transform>s/-/_/g</roles_transform>
         </token>

@@ -17,6 +17,7 @@ server:
   transport: http
   address: "0.0.0.0"
   port: 8081
+  public_url: "${MCP_URL}"
 
   oauth:
     enabled: true
@@ -40,3 +41,8 @@ server:
     client_id: "mcp-client"
     client_secret: "${MCP_CLIENT_SECRET}"
     scopes: ["openid", "email", "profile"]
+    jwks_uri: "${MCP_HOST}/realms/grafana/protocol/openid-connect/certs"
+
+openapi:
+  enabled: true
+  tls: false

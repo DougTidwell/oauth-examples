@@ -1,0 +1,34 @@
+{
+  "basic_login": true,
+  "idps": [
+    {
+      "id": "keycloak",
+      "label": "Keycloak",
+      "issuer": "https://doug-keycloak.ngrok.app",
+      "client_id": "webapp-client",
+      "client_secret": "webapp-secret"
+    },
+    {
+      "id": "google-antalya",
+      "label": "Google (Antalya)",
+      "issuer": "https://accounts.google.com",
+      "client_id": "google-client-id",
+      "client_secret": "google-secret"
+    },
+    {
+      "id": "google-github",
+      "label": "Google (github.demo)",
+      "issuer": "https://accounts.google.com",
+      "client_id": "google-client-id",
+      "client_secret": "google-secret",
+      "ch_auth": "basic"
+    }
+  ],
+  "hosts": [
+    { "label": "Unified demo (Keycloak)", "url": "http://localhost:8123", "auth": "oauth", "idp": "keycloak" },
+    { "label": "Antalya (demo:demo)", "url": "https://antalya.demo.altinity.cloud", "auth": "basic", "user": "demo", "password": "demo" },
+    { "label": "Antalya (Google SSO)", "url": "https://antalya.demo.altinity.cloud", "auth": "oauth", "idp": "google-antalya" },
+    { "label": "github.demo (demo:demo)", "url": "https://github.demo.altinity.cloud", "auth": "basic", "user": "demo", "password": "demo" },
+    { "label": "github.demo (Google SSO)", "url": "https://github.demo.altinity.cloud", "auth": "oauth", "idp": "google-github" }
+  ]
+}

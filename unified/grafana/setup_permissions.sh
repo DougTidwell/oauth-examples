@@ -57,7 +57,7 @@ set_folder_perms "$PUBLIC_UID" \
     "public (Viewer+)"
 
 set_folder_perms "$ANALYTICS_UID" \
-    '{"items":[{"role":"Editor","permission":1},{"role":"Admin","permission":4}]}' \
+    '{"items":[{"role":"Editor","permission":2},{"role":"Admin","permission":4}]}' \
     "analytics (Editor+)"
 
 set_folder_perms "$ADMIN_UID" \

@@ -91,42 +91,6 @@
         "/clickhouse-readers",
         "/grafana-viewers"
       ]
-    },
-    {
-      "username": "demo",
-      "email": "demo@example.com",
-      "firstName": "Demo",
-      "lastName": "User",
-      "enabled": true,
-      "credentials": [
-        {
-          "type": "password",
-          "value": "demo",
-          "temporary": false
-        }
-      ],
-      "groups": [
-        "/clickhouse-admins",
-        "/grafana-admins"
-      ]
-    },
-    {
-      "username": "priya",
-      "email": "priya@example.com",
-      "firstName": "Priya",
-      "lastName": "Native",
-      "enabled": true,
-      "credentials": [
-        {
-          "type": "password",
-          "value": "priya",
-          "temporary": false
-        }
-      ],
-      "groups": [
-        "/clickhouse-analysts",
-        "/grafana-editors"
-      ]
     }
   ],
   "clients": [
@@ -158,7 +122,11 @@
             "userinfo.token.claim": "true"
           }
         }
-      ]
+      ],
+      "attributes": {
+        "access.token.as.jwt": "false",
+        "refresh.token.as.jwt": "false"
+      }
     },
     {
       "clientId": "webapp-client",
@@ -188,7 +156,11 @@
             "userinfo.token.claim": "true"
           }
         }
-      ]
+      ],
+      "attributes": {
+        "access.token.as.jwt": "false",
+        "refresh.token.as.jwt": "false"
+      }
     },
     {
       "clientId": "mcp-client",
@@ -196,14 +168,54 @@
       "publicClient": false,
       "secret": "${MCP_CLIENT_SECRET}",
       "redirectUris": [
-        "${MCP_HOST}"
+        "${MCP_HOST}/*",
+        "https://doug-mcp.ngrok.app/*"
       ],
       "webOrigins": [
-        "${MCP_HOST}"
+        "${MCP_HOST}",
+        "https://doug-mcp.ngrok.app"
       ],
       "standardFlowEnabled": true,
       "directAccessGrantsEnabled": false,
       "protocol": "openid-connect",
+      "protocolMappers": [
+        {
+          "name": "groups",
+          "protocol": "openid-connect",
+          "protocolMapper": "oidc-group-membership-mapper",
+          "consentRequired": false,
+          "config": {
+            "full.path": "false",
+            "id.token.claim": "true",
+            "access.token.claim": "true",
+            "claim.name": "groups",
+            "userinfo.token.claim": "true"
+          }
+        }
+      ],
+      "attributes": {
+        "access.token.as.jwt": "false",
+        "refresh.token.as.jwt": "false"
+      }
+    },
+    {
+      "clientId": "opaque-client",
+      "enabled": true,
+      "publicClient": false,
+      "secret": "opaque-secret",
+      "redirectUris": [
+        "${WEBAPP_HOST}/*"
+      ],
+      "webOrigins": [
+        "${WEBAPP_HOST}"
+      ],
+      "standardFlowEnabled": true,
+      "directAccessGrantsEnabled": true,
+      "protocol": "openid-connect",
+      "attributes": {
+        "access.token.as.jwt": "false",
+        "refresh.token.as.jwt": "false"
+      },
       "protocolMappers": [
         {
           "name": "groups",

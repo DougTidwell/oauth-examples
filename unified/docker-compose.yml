@@ -21,13 +21,10 @@ services:
       - |
         apk add --no-cache gettext > /dev/null
         envsubst < /templates/grafana-realm.json.template > /output/keycloak/grafana-realm.json
-        envsubst < /templates/config.yaml.template        > /output/mcp/config.yaml
         echo "Templates expanded OK"
     volumes:
       - ./keycloak/grafana-realm.json.template:/templates/grafana-realm.json.template:ro
-      - ./mcp/config.yaml.template:/templates/config.yaml.template:ro
       - keycloak-import:/output/keycloak
-      - mcp-config:/output/mcp
     restart: "no"
 
   keycloak:
@@ -65,6 +62,9 @@ services:
       - ./clickhouse/startup_scripts.xml:/etc/clickhouse-server/config.d/startup_scripts.xml:ro
       - ./clickhouse/processor_directory.xml:/etc/clickhouse-server/config.d/processor_directory.xml:ro
       - ./clickhouse/session-log.xml:/etc/clickhouse-server/config.d/session-log.xml:ro
+      - ./clickhouse/sql_browser/sql.html:/var/lib/clickhouse/user_files/sql.html:rw
+      - ./clickhouse/sql_browser/sql-config.json:/var/lib/clickhouse/user_files/sql-config.json:rw
+      - ./clickhouse/sql_browser/sql-browser-handler.xml:/etc/clickhouse-server/config.d/sql-browser-handler.xml:ro
       - ./clickhouse/01_create_tables.sh:/docker-entrypoint-initdb.d/01_create_tables.sh:ro
       - ./clickhouse/02_load_data.sh:/docker-entrypoint-initdb.d/02_load_data.sh:ro
       - ./clickhouse/orders_raw.csv:/docker-entrypoint-initdb.d/orders_raw.csv:ro
@@ -160,10 +160,10 @@ services:
 
   mcp:
     profiles: ["mcp"]
-    image: ghcr.io/altinity/altinity-mcp:latest
+    image: ghcr.io/altinity/altinity-mcp:1.6.0
     command: ["--config", "/etc/mcp/config.yaml"]
     volumes:
-      - mcp-config:/etc/mcp:ro
+      - ./mcp/config.yaml:/etc/mcp/config.yaml:ro
     ports:
       - "8081:8081"
     depends_on:
@@ -176,5 +176,3 @@ services:
 
 volumes:
   keycloak-import:
-  mcp-config:
-

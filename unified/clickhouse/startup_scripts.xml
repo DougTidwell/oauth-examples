@@ -18,10 +18,6 @@
         <scripts>
             <query>CREATE ROLE OR REPLACE clickhouse_admins</query>
         </scripts>
-        <!-- reader_role is the common_role given to all token users -->
-        <scripts>
-            <query>CREATE ROLE OR REPLACE reader_role</query>
-        </scripts>
 
         <!-- ============================================================
              GRANTS
@@ -30,19 +26,14 @@
              raw db       → admins only
              ============================================================ -->
 
-        <!-- reader_role (everyone): reports db only -->
+        <!-- clickhouse_readers (everyone): reports db only -->
         <scripts>
-            <query>GRANT SELECT ON reports.* TO reader_role</query>
-        </scripts>
-
-        <!-- clickhouse_readers: same as reader_role (belt + suspenders) -->
-        <scripts>
-            <query>GRANT reader_role TO clickhouse_readers</query>
+            <query>GRANT SELECT ON reports.* TO clickhouse_readers</query>
         </scripts>
 
         <!-- clickhouse_analysts: reports + analytics -->
         <scripts>
-            <query>GRANT reader_role TO clickhouse_analysts</query>
+            <query>GRANT clickhouse_readers TO clickhouse_analysts</query>
         </scripts>
         <scripts>
             <query>GRANT SELECT ON analytics.* TO clickhouse_analysts</query>
@@ -61,24 +52,5 @@
         <scripts>
             <query>GRANT SELECT ON system.processes TO clickhouse_admins</query>
         </scripts>
-
-        <!-- ============================================================
-             DAVE — a native ClickHouse user
-             
-             As a password-auth user, priya has reader_role only (reports.*).
-             When priya authenticates via JWT token instead, Keycloak says she
-             belongs to clickhouse-analysts, so she gets clickhouse_analysts
-             (reports.* + analytics.*).
-             
-             This demonstrates that the same person gets different access
-             depending on HOW they authenticate — password vs token.
-             ============================================================ -->
-        <scripts>
-            <query>CREATE USER IF NOT EXISTS priya IDENTIFIED BY 'priya'</query>
-        </scripts>
-        <scripts>
-            <query>GRANT reader_role TO priya</query>
-        </scripts>
-
     </startup_scripts>
 </clickhouse>

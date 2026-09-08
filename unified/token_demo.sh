@@ -33,15 +33,6 @@ ch_jwt() {
         --query "$query" 2>&1
 }
 
-# Password auth via native TCP: regular username/password
-ch_pass() {
-    local user="$1" pass="$2" query="$3"
-    docker compose exec clickhouse clickhouse-client \
-        --host "$CH_HOST" --port "$CH_PORT" \
-        --user "$user" --password "$pass" \
-        --query "$query" 2>&1
-}
-
 # Token auth via HTTP: Authorization: Bearer header (same path Grafana uses)
 ch_http_jwt() {
     local token="$1" query="$2"
@@ -52,13 +43,13 @@ ch_http_jwt() {
 
 divider() {
     echo
-    echo "══════════════════════════════════════════════════════"
+    echo "════════════════════════════════════════════════════════════════"
     echo "  $1"
-    echo "══════════════════════════════════════════════════════"
+    echo "════════════════════════════════════════════════════════════════"
 }
 
-ok()   { echo "  ✓ $1"; }
-fail() { echo "  ✗ $1"; }
+ok()   { echo "  ✅ $1"; }
+fail() { echo "  ❌ $1"; }
 
 run_query() {
     # run_query <label> <expected ok|fail> <result>
@@ -74,49 +65,41 @@ run_query() {
 
 # ── SECTION 1: Token auth via --jwt flag ─────────────────────────────────────
 
+divider "1️⃣  Native TCP - Passing token to clickhouse-client"
+echo "  This passes the token to clickhouse-client via the --jwt option."
+
 divider "amara — token auth (clickhouse-admins)"
 AMARA_TOKEN=$(get_token amara amara)
-echo "  Token (truncated): ${AMARA_TOKEN:0:50}..."
-run_query "currentUser()"        ok   "$(ch_jwt "$AMARA_TOKEN" 'SELECT currentUser()')"
-run_query "active roles"         ok   "$(ch_jwt "$AMARA_TOKEN" 'SELECT groupArray(role_name) FROM system.current_roles')"
-run_query "raw.orders (admins)"  ok   "$(ch_jwt "$AMARA_TOKEN" 'SELECT count() FROM raw.orders')"
+run_query "currentUser()"                        ok   "$(ch_jwt "$AMARA_TOKEN" 'SELECT currentUser()')"
+run_query "active roles"                         ok   "$(ch_jwt "$AMARA_TOKEN" 'SELECT groupArray(role_name) FROM system.current_roles')"
+run_query "reports.monthly_revenue (readers+)"   ok   "$(ch_jwt "$AMARA_TOKEN" 'SELECT count() FROM reports.monthly_revenue')"
+run_query "analytics.orders (analysts+)"         ok   "$(ch_jwt "$AMARA_TOKEN" 'SELECT count() FROM analytics.orders')"
+run_query "raw.orders (admins)"                  ok   "$(ch_jwt "$AMARA_TOKEN" 'SELECT count() FROM raw.orders')"
+run_query "get schema" ok "$(ch_jwt "$MATEO_TOKEN" 'SELECT name, type, default_type, default_expression, comment FROM system.columns WHERE database = ''reports'' AND table = ''monthly_revenue''')"
 
 divider "helen — token auth (clickhouse-analysts)"
 HELEN_TOKEN=$(get_token helen helen)
-run_query "currentUser()"                    ok   "$(ch_jwt "$HELEN_TOKEN" 'SELECT currentUser()')"
-run_query "analytics.orders (analysts+)"     ok   "$(ch_jwt "$HELEN_TOKEN" 'SELECT count() FROM analytics.orders')"
-run_query "raw.orders (admins only)"         fail "$(ch_jwt "$HELEN_TOKEN" 'SELECT count() FROM raw.orders')"
+run_query "currentUser()"                        ok   "$(ch_jwt "$HELEN_TOKEN" 'SELECT currentUser()')"
+run_query "active roles"                         ok   "$(ch_jwt "$HELEN_TOKEN" 'SELECT groupArray(role_name) FROM system.current_roles')"
+run_query "reports.monthly_revenue (readers+)"   ok   "$(ch_jwt "$HELEN_TOKEN" 'SELECT count() FROM reports.monthly_revenue')"
+run_query "analytics.orders (analysts+)"         ok   "$(ch_jwt "$HELEN_TOKEN" 'SELECT count() FROM analytics.orders')"
+run_query "raw.orders (admins only)"             fail "$(ch_jwt "$HELEN_TOKEN" 'SELECT count() FROM raw.orders')"
 
 divider "mateo — token auth (clickhouse-readers)"
 MATEO_TOKEN=$(get_token mateo mateo)
 run_query "currentUser()"                        ok   "$(ch_jwt "$MATEO_TOKEN" 'SELECT currentUser()')"
+run_query "active roles"                         ok   "$(ch_jwt "$MATEO_TOKEN" 'SELECT groupArray(role_name) FROM system.current_roles')"
 run_query "reports.monthly_revenue (readers+)"   ok   "$(ch_jwt "$MATEO_TOKEN" 'SELECT count() FROM reports.monthly_revenue')"
 run_query "analytics.orders (analysts+)"         fail "$(ch_jwt "$MATEO_TOKEN" 'SELECT count() FROM analytics.orders')"
+run_query "raw.orders (admins only)"             fail "$(ch_jwt "$MATEO_TOKEN" 'SELECT count() FROM raw.orders')"
+#run_query "get schema"             fail "$(ch_jwt "$MATEO_TOKEN" 'SELECT name, type, default_type, default_expression, comment FROM system.columns WHERE database = `raw` AND table = `orders`)"
+run_query "get schema" fail "$(ch_jwt "$MATEO_TOKEN" 'SELECT name, type, default_type, default_expression, comment FROM system.columns WHERE database = \"reports\" AND table = \"monthly_revenue\"')"
 
-# ── SECTION 2: Priya — password vs token ──────────────────────────────────────
+# ── SECTION 2: HTTP interface (same path as Grafana) ─────────────────────────
 
-divider "priya — password auth (native ClickHouse user, reader_role only)"
-echo "  Priya exists in ClickHouse with IDENTIFIED BY 'priya'."
-echo "  Her local grant: reader_role → reports.* only"
-echo ""
-run_query "currentUser()"                      ok   "$(ch_pass priya priya 'SELECT currentUser()')"
-run_query "reports.monthly_revenue (granted)"  ok   "$(ch_pass priya priya 'SELECT count() FROM reports.monthly_revenue')"
-run_query "analytics.orders (not granted)"     fail "$(ch_pass priya priya 'SELECT count() FROM analytics.orders')"
-
-divider "priya — token auth (Keycloak: clickhouse-analysts)"
-PRIYA_TOKEN=$(get_token priya priya)
-echo "  Priya's Keycloak account is in clickhouse-analysts."
-echo "  Via --jwt, ClickHouse ignores the local user definition"
-echo "  and assigns roles from the JWT groups claim instead."
-echo ""
-run_query "currentUser()"                       ok   "$(ch_jwt "$PRIYA_TOKEN" 'SELECT currentUser()')"
-run_query "analytics.orders (now accessible)"   ok   "$(ch_jwt "$PRIYA_TOKEN" 'SELECT count() FROM analytics.orders')"
-run_query "raw.orders (still blocked)"          fail "$(ch_jwt "$PRIYA_TOKEN" 'SELECT count() FROM raw.orders')"
-
-# ── SECTION 3: HTTP interface (same path as Grafana) ─────────────────────────
-
-divider "HTTP interface — Authorization: Bearer (Grafana's path)"
+divider "2️⃣  HTTP interface — Authorization: Bearer"
 echo "  This is how the Grafana plugin forwards tokens to ClickHouse."
+echo "  Query: SELECT currentUser()"
 echo ""
 AMARA_HTTP=$(ch_http_jwt "$AMARA_TOKEN" "SELECT currentUser()")
 HELEN_HTTP=$(ch_http_jwt "$HELEN_TOKEN" "SELECT currentUser()")
@@ -130,12 +113,10 @@ ok "mateo via HTTP: $MATEO_HTTP"
 divider "Summary"
 cat << 'TABLE'
 
-  User   Auth       Flag        Roles assigned          raw  analytics  reports
-  ─────  ─────────  ──────────  ──────────────────────  ───  ─────────  ───────
-  amara  token      --jwt       clickhouse_admins        ✓       ✓         ✓
-  helen  token      --jwt       clickhouse_analysts      ✗       ✓         ✓
-  mateo  token      --jwt       clickhouse_readers       ✗       ✗         ✓
-  priya  password   --password  reader_role (local)      ✗       ✗         ✓
-  priya  token      --jwt       clickhouse_analysts      ✗       ✓         ✓
+  User   Roles assigned          raw  analytics  reports
+  ─────  ──────────────────────  ───  ─────────  ───────
+  amara  clickhouse_admins        ✅      ✅        ✅
+  helen  clickhouse_analysts      ❌      ✅        ✅
+  mateo  clickhouse_readers       ❌      ❌        ✅
 
 TABLE
