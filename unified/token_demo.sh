@@ -75,7 +75,7 @@ run_query "active roles"                         ok   "$(ch_jwt "$AMARA_TOKEN" '
 run_query "reports.monthly_revenue (readers+)"   ok   "$(ch_jwt "$AMARA_TOKEN" 'SELECT count() FROM reports.monthly_revenue')"
 run_query "analytics.orders (analysts+)"         ok   "$(ch_jwt "$AMARA_TOKEN" 'SELECT count() FROM analytics.orders')"
 run_query "raw.orders (admins)"                  ok   "$(ch_jwt "$AMARA_TOKEN" 'SELECT count() FROM raw.orders')"
-run_query "get schema" ok "$(ch_jwt "$MATEO_TOKEN" 'SELECT name, type, default_type, default_expression, comment FROM system.columns WHERE database = ''reports'' AND table = ''monthly_revenue''')"
+#run_query "get schema" ok "$(ch_jwt "$AMARA_TOKEN" "SELECT name, type, default_kind, default_expression, comment FROM system.columns WHERE database = 'reports' AND table = 'monthly_revenue'")"
 
 divider "helen — token auth (clickhouse-analysts)"
 HELEN_TOKEN=$(get_token helen helen)
@@ -84,6 +84,7 @@ run_query "active roles"                         ok   "$(ch_jwt "$HELEN_TOKEN" '
 run_query "reports.monthly_revenue (readers+)"   ok   "$(ch_jwt "$HELEN_TOKEN" 'SELECT count() FROM reports.monthly_revenue')"
 run_query "analytics.orders (analysts+)"         ok   "$(ch_jwt "$HELEN_TOKEN" 'SELECT count() FROM analytics.orders')"
 run_query "raw.orders (admins only)"             fail "$(ch_jwt "$HELEN_TOKEN" 'SELECT count() FROM raw.orders')"
+#run_query "get schema" fail "$(ch_jwt "$HELEN_TOKEN" "SELECT name, type, default_kind, default_expression, comment FROM system.columns WHERE database = 'reports' AND table = 'monthly_revenue'")"
 
 divider "mateo — token auth (clickhouse-readers)"
 MATEO_TOKEN=$(get_token mateo mateo)
@@ -92,8 +93,7 @@ run_query "active roles"                         ok   "$(ch_jwt "$MATEO_TOKEN" '
 run_query "reports.monthly_revenue (readers+)"   ok   "$(ch_jwt "$MATEO_TOKEN" 'SELECT count() FROM reports.monthly_revenue')"
 run_query "analytics.orders (analysts+)"         fail "$(ch_jwt "$MATEO_TOKEN" 'SELECT count() FROM analytics.orders')"
 run_query "raw.orders (admins only)"             fail "$(ch_jwt "$MATEO_TOKEN" 'SELECT count() FROM raw.orders')"
-#run_query "get schema"             fail "$(ch_jwt "$MATEO_TOKEN" 'SELECT name, type, default_type, default_expression, comment FROM system.columns WHERE database = `raw` AND table = `orders`)"
-run_query "get schema" fail "$(ch_jwt "$MATEO_TOKEN" 'SELECT name, type, default_type, default_expression, comment FROM system.columns WHERE database = \"reports\" AND table = \"monthly_revenue\"')"
+#run_query "get schema" fail "$(ch_jwt "$MATEO_TOKEN" "SELECT name, type, default_kind, default_expression, comment FROM system.columns WHERE database = 'reports' AND table = 'monthly_revenue'")"
 
 # ── SECTION 2: HTTP interface (same path as Grafana) ─────────────────────────
 

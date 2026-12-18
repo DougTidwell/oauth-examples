@@ -17,7 +17,7 @@
         <token>
             <processor>keycloak</processor>
             <common_roles>
-                <reader_role />
+                <clickhouse_readers />
             </common_roles>
             <roles_transform>s/-/_/g</roles_transform>
         </token>

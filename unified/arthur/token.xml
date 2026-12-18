@@ -1,0 +1,23 @@
+<clickhouse>
+    <allow_experimental_export_merge_tree_partition>1</allow_experimental_export_merge_tree_partition>
+    <enable_token_forwarding>1</enable_token_forwarding>
+    <token_processors>
+        <keycloak>
+            <type>jwt_dynamic_jwks</type>
+            <jwks_uri>https://doug-keycloak.ngrok.app/realms/grafana/protocol/openid-connect/certs</jwks_uri>
+            <jwks_cache_lifetime>3600</jwks_cache_lifetime>
+            <username_claim>email</username_claim>
+            <groups_claim>groups</groups_claim>
+            <token_cache_lifetime>60</token_cache_lifetime>
+        </keycloak>
+    </token_processors>
+    <user_directories>
+        <users_xml><path>users.xml</path></users_xml>
+        <local_directory><path>/var/lib/clickhouse/access/</path></local_directory>
+        <token>
+            <processor>keycloak</processor>
+            <common_roles><clickhouse_readers/></common_roles>
+            <roles_transform>s/-/_/g</roles_transform>
+        </token>
+    </user_directories>
+</clickhouse>

@@ -1,0 +1,240 @@
+{
+  "realm": "grafana",
+  "enabled": true,
+  "loginTheme": "altinity",
+  "sslRequired": "none",
+  "registrationAllowed": false,
+  "loginWithEmailAllowed": true,
+  "duplicateEmailsAllowed": false,
+  "resetPasswordAllowed": false,
+  "editUsernameAllowed": false,
+  "bruteForceProtected": false,
+  "accessTokenLifespan": 900,
+  "ssoSessionMaxLifespan": 36000,
+  "groups": [
+    {
+      "name": "clickhouse-admins",
+      "path": "/clickhouse-admins"
+    },
+    {
+      "name": "clickhouse-analysts",
+      "path": "/clickhouse-analysts"
+    },
+    {
+      "name": "clickhouse-readers",
+      "path": "/clickhouse-readers"
+    },
+    {
+      "name": "grafana-admins",
+      "path": "/grafana-admins"
+    },
+    {
+      "name": "grafana-editors",
+      "path": "/grafana-editors"
+    },
+    {
+      "name": "grafana-viewers",
+      "path": "/grafana-viewers"
+    }
+  ],
+  "users": [
+    {
+      "username": "amara",
+      "email": "amara@example.com",
+      "firstName": "Amara",
+      "lastName": "Admin",
+      "enabled": true,
+      "realmRoles": [
+        "offline_access"
+      ],
+      "credentials": [
+        {
+          "type": "password",
+          "value": "amara",
+          "temporary": false
+        }
+      ],
+      "groups": [
+        "/clickhouse-admins",
+        "/grafana-admins"
+      ]
+    },
+    {
+      "username": "helen",
+      "email": "helen@example.com",
+      "firstName": "Helen",
+      "lastName": "Analyst",
+      "enabled": true,
+      "realmRoles": [
+        "offline_access"
+      ],
+      "credentials": [
+        {
+          "type": "password",
+          "value": "helen",
+          "temporary": false
+        }
+      ],
+      "groups": [
+        "/clickhouse-analysts",
+        "/grafana-editors"
+      ]
+    },
+    {
+      "username": "mateo",
+      "email": "mateo@example.com",
+      "firstName": "Mateo",
+      "lastName": "Reader",
+      "enabled": true,
+      "realmRoles": [
+        "offline_access"
+      ],
+      "credentials": [
+        {
+          "type": "password",
+          "value": "mateo",
+          "temporary": false
+        }
+      ],
+      "groups": [
+        "/clickhouse-readers",
+        "/grafana-viewers"
+      ]
+    }
+  ],
+  "clients": [
+    {
+      "clientId": "grafana-client",
+      "enabled": true,
+      "publicClient": false,
+      "secret": "${GRAFANA_CLIENT_SECRET}",
+      "redirectUris": [
+        "http://localhost:8123/sql",
+        "http://localhost:8123/sql/",
+        "${GRAFANA_HOST}/*"
+      ],
+      "webOrigins": [
+        "${GRAFANA_HOST}"
+      ],
+      "standardFlowEnabled": true,
+      "directAccessGrantsEnabled": true,
+      "protocol": "openid-connect",
+      "protocolMappers": [
+        {
+          "name": "groups",
+          "protocol": "openid-connect",
+          "protocolMapper": "oidc-group-membership-mapper",
+          "consentRequired": false,
+          "config": {
+            "full.path": "false",
+            "id.token.claim": "true",
+            "access.token.claim": "true",
+            "claim.name": "groups",
+            "userinfo.token.claim": "true"
+          }
+        }
+      ]
+    },
+    {
+      "clientId": "webapp-client",
+      "enabled": true,
+      "publicClient": false,
+      "secret": "${WEBAPP_CLIENT_SECRET}",
+      "redirectUris": [
+        "http://localhost:8123/sql",
+        "http://localhost:8123/sql/",
+        "${WEBAPP_HOST}/*"
+      ],
+      "webOrigins": [
+        "${WEBAPP_HOST}"
+      ],
+      "standardFlowEnabled": true,
+      "directAccessGrantsEnabled": true,
+      "protocol": "openid-connect",
+      "protocolMappers": [
+        {
+          "name": "groups",
+          "protocol": "openid-connect",
+          "protocolMapper": "oidc-group-membership-mapper",
+          "consentRequired": false,
+          "config": {
+            "full.path": "false",
+            "id.token.claim": "true",
+            "access.token.claim": "true",
+            "claim.name": "groups",
+            "userinfo.token.claim": "true"
+          }
+        }
+      ]
+    },
+    {
+      "clientId": "mcp-client",
+      "enabled": true,
+      "publicClient": false,
+      "secret": "${MCP_CLIENT_SECRET}",
+      "redirectUris": [
+        "http://localhost:8123/sql",
+        "http://localhost:8123/sql/",
+        "${MCP_HOST}/*",
+        "https://claude.ai/api/mcp/auth_callback",
+        "https://claude.com/api/mcp/auth_callback",
+        "http://localhost:8787/callback",
+        "cursor://anysphere.cursor-mcp/oauth/callback",
+        "https://www.cursor.com/agents/mcp/oauth/callback"
+      ],
+      "webOrigins": [
+        "${MCP_HOST}"
+      ],
+      "standardFlowEnabled": true,
+      "directAccessGrantsEnabled": true,
+      "protocol": "openid-connect",
+      "protocolMappers": [
+        {
+          "name": "groups",
+          "protocol": "openid-connect",
+          "protocolMapper": "oidc-group-membership-mapper",
+          "consentRequired": false,
+          "config": {
+            "full.path": "false",
+            "id.token.claim": "true",
+            "access.token.claim": "true",
+            "claim.name": "groups",
+            "userinfo.token.claim": "true"
+          }
+        }
+      ]
+    },
+    {
+      "clientId": "opaque-client",
+      "enabled": true,
+      "publicClient": false,
+      "secret": "${OPAQUE_CLIENT_SECRET}",
+      "redirectUris": [
+        "http://localhost:8123/sql",
+        "http://localhost:8123/sql/",
+        "${WEBAPP_HOST}/*"
+      ],
+      "webOrigins": [
+        "${WEBAPP_HOST}"
+      ],
+      "standardFlowEnabled": true,
+      "directAccessGrantsEnabled": true,
+      "protocol": "openid-connect",
+      "protocolMappers": [
+        {
+          "name": "groups",
+          "protocol": "openid-connect",
+          "protocolMapper": "oidc-group-membership-mapper",
+          "consentRequired": false,
+          "config": {
+            "full.path": "false",
+            "id.token.claim": "true",
+            "access.token.claim": "true",
+            "claim.name": "groups",
+            "userinfo.token.claim": "true"
+          }
+        }
+      ]
+    }
+  ]
+}

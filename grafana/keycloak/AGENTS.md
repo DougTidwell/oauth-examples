@@ -65,10 +65,7 @@ ClickHouse's token processor (`processor_directory.xml`) calls Keycloak's userin
 clickhouse_readers  → SELECT on reports.*
 clickhouse_analysts → SELECT on reports.* + analytics.*
 clickhouse_admins   → SELECT on reports.* + analytics.* + raw.*
-reader_role         → SELECT on reports.* (assigned to all token users via common_roles)
 ```
-
-`priya` is a native ClickHouse user (`IDENTIFIED BY 'priya'`) with `reader_role` only. When they authenticate via JWT instead, their Keycloak group (`clickhouse-analysts`) gives them analyst access. Same person, different access depending on auth method.
 
 ## ClickHouse query format for Grafana dashboards
 

@@ -18,16 +18,6 @@ Grafana takes about 90 seconds to install the ClickHouse plugin. The `grafana-se
 | helen   | helen      | clickhouse-analysts, grafana-editors              | analytics + reports        | Editor       |
 | mateo | mateo    | clickhouse-readers, grafana-viewers               | reports only               | Viewer       |
 | demo  | demo     | clickhouse-admins, grafana-admins                 | raw + analytics + reports  | Admin        |
-| priya  | priya     | clickhouse-analysts, grafana-editors (Keycloak)   | see below                  | Editor       |
-
-### Priya — two identities
-
-Priya exists in both ClickHouse and Keycloak. Their access depends on how they authenticate:
-
-| Auth method | How | ClickHouse access |
-|-------------|-----|-------------------|
-| Password | `clickhouse-client --user priya --password priya` | reports only (`reader_role`) |
-| JWT token | `clickhouse-client --jwt $TOKEN` | reports + analytics (`clickhouse_analysts`) |
 
 Amara, Helen, and Mateo have no local ClickHouse accounts at all. ClickHouse trusts the JWT Keycloak issues and assigns roles from the `groups` claim automatically.
 
@@ -37,7 +27,7 @@ Amara, Helen, and Mateo have no local ClickHouse accounts at all. ClickHouse tru
 
 ![The Grafana reports dashboard](../../docs/images/oauth_grafana_reports_dashboard.svg)
 
-**Helen and Priya (Editor)** — *Executive Overview* and *Analytics Dashboard*: daily revenue time series, top products, margin by category, order volume trends. Data from `analytics.*` and `reports.*`. The Analytics dashboard looks like this: 
+**Helen (Editor)** — *Executive Overview* and *Analytics Dashboard*: daily revenue time series, top products, margin by category, order volume trends. Data from `analytics.*` and `reports.*`. The Analytics dashboard looks like this: 
 
 ![The Grafana analytics dashboard](../../docs/images/oauth_grafana_analytics_dashboard.svg)
 

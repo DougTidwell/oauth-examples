@@ -1,0 +1,22 @@
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Effect": "Allow",
+            "Principal": {
+                "Federated": "arn:aws:iam::446527654354:oidc-provider/doug-keycloak.ngrok.app/realms/grafana"
+            },
+            "Action": "sts:AssumeRoleWithWebIdentity",
+            "Condition": {
+                "StringEquals": {
+                    "doug-keycloak.ngrok.app/realms/grafana:aud": "webapp-client"
+                }
+            }
+        },
+{
+  "Effect": "Allow",
+  "Principal": { "AWS": "arn:aws:iam::446527654354:user/arthur-export" },
+  "Action": "sts:AssumeRole"
+}
+    ]
+}

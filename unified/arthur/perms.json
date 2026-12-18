@@ -1,0 +1,41 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "GlueReadAndCommit",
+      "Effect": "Allow",
+      "Action": [
+        "glue:GetDatabase",
+        "glue:GetDatabases",
+        "glue:GetTable",
+        "glue:GetTables",
+        "glue:UpdateTable"
+      ],
+      "Resource": [
+        "arn:aws:glue:us-east-1:446527654354:catalog",
+        "arn:aws:glue:us-east-1:446527654354:database/arthur",
+        "arn:aws:glue:us-east-1:446527654354:table/arthur/*"
+      ]
+    },
+    {
+      "Sid": "ListWarehouse",
+      "Effect": "Allow",
+      "Action": "s3:ListBucket",
+      "Resource": "arn:aws:s3:::maddie-s3-glue-bucket",
+      "Condition": {
+        "StringLike": { "s3:prefix": "wednesday/warehouse/*" }
+      }
+    },
+    {
+      "Sid": "ReadWriteWarehouse",
+      "Effect": "Allow",
+      "Action": [
+        "s3:GetObject",
+        "s3:PutObject",
+        "s3:DeleteObject",
+        "s3:AbortMultipartUpload"
+      ],
+      "Resource": "arn:aws:s3:::maddie-s3-glue-bucket/wednesday/warehouse/*"
+    }
+  ]
+}

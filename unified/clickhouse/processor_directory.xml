@@ -1,16 +1,16 @@
-<clickhouse>
+<!-- <clickhouse>
     <token_processors>
         <keycloak>
-            <type>OpenID</type>
+            <type>openid</type>
             <userinfo_endpoint>http://keycloak:8080/realms/grafana/protocol/openid-connect/userinfo</userinfo_endpoint>
-            <token_introspection_endpoint>http://keycloak:8080/realms/grafana/protocol/openid-connect/token/introspect</token_introspection_endpoint>
+            <token_introspection_endpoint>http://keycloak:8080/realms/grafana/protocol/openid-connect/token/introspect</token_introspection_endpoint> -->
             <!-- jwks_uri intentionally omitted: if present, ClickHouse validates the JWT
                  signature locally and checks iss against the JWKS issuer
                  (http://keycloak:8080). Tokens fetched via localhost:8080 have
                  iss=http://localhost:8080 and fail that check.
                  Without jwks_uri, ClickHouse always calls userinfo_endpoint to
                  validate, which works regardless of how the token was obtained. -->
-            <token_cache_lifetime>60</token_cache_lifetime>
+<!--            <token_cache_lifetime>60</token_cache_lifetime>
             <username_claim>email</username_claim>
         </keycloak>
     </token_processors>
@@ -23,4 +23,60 @@
             <roles_transform>s/-/_/g</roles_transform>
         </token>
     </user_directories>
+</clickhouse> -->
+<clickhouse>
+    <logger>
+        <level>trace</level>
+    </logger>
+    <enable_token_forwarding>1</enable_token_forwarding>
+    <token_processors>
+        <keycloak>
+            <type>jwt_dynamic_jwks</type>
+            <jwks_uri>https://doug-keycloak.ngrok.app/realms/grafana/protocol/openid-connect/certs</jwks_uri>
+            <jwks_cache_lifetime>3600</jwks_cache_lifetime>
+            <expected_issuer>https://doug-keycloak.ngrok.app/realms/grafana</expected_issuer>
+            <expected_audience>webapp-client</expected_audience>
+            <expected_typ>JWT</expected_typ>
+            <verifier_leeway>30</verifier_leeway>
+            <username_claim>email</username_claim>
+            <groups_claim>groups</groups_claim>
+            <token_cache_lifetime>60</token_cache_lifetime>
+            <introspection_client_id>webapp-client</introspection_client_id>
+            <introspection_client_secret>webapp-secret</introspection_client_secret>
+        </keycloak>
+    </token_processors>
+    <user_directories>
+        <token>
+            <processor>keycloak</processor>
+            <common_roles>
+                <clickhouse_readers />
+            </common_roles>
+            <roles_transform>s/-/_/g</roles_transform>
+        </token>
+    </user_directories>
 </clickhouse>
+<!--<clickhouse>-->
+<!--    <logger>-->
+<!--        <level>trace</level>-->
+<!--    </logger>-->
+<!--    <enable_token_forwarding>1</enable_token_forwarding>-->
+<!--        <token_processors>-->
+<!--            <google_prod>-->
+<!--                <type>google</type>-->
+<!--                <expected_audience>277012958298-mmslje6mrove36q2dk1df5uub7l3f8nk.apps.googleusercontent.com</expected_audience>-->
+<!--                <username_claim>email</username_claim>-->
+<!--            </google_prod>-->
+<!--        </token_processors>-->
+<!--    <user_directories>-->
+<!--        <token>-->
+<!--            <processor>google_prod</processor>-->
+<!--            <common_roles>-->
+<!--                <clickhouse_admins/>-->
+<!--            </common_roles>-->
+<!--            <roles_filter>[a-zA-Z0-9._%+-]+@altinity\.com</roles_filter>-->
+<!--            <roles_transform>s/.*/clickhouse_admins/</roles_transform>-->
+<!--            <roles_transform>s/.*@([^.]+)\..*/\1/</roles_transform>-->
+<!--            <roles_transform>s/@.*//</roles_transform>-->
+<!--        </token>-->
+<!--    </user_directories>-->
+<!--</clickhouse>-->

@@ -1,0 +1,869 @@
+2026.11.11 17:13:43.729634 [ 92 ] {} <Warning> Application: Listen [0.0.0.0]:9009 failed: Poco::Exception. Code: 1000, e.code() = 98, Net Exception: Address already in use: 0.0.0.0:9009 (version 26.6.8.20004.altinityantalya (altinity build)). If it is an IPv6 or IPv4 address and your host has disabled IPv6 or IPv4, then consider to specify not disabled IPv4 or IPv6 address to listen in <listen_host> element of configuration file. Example for disabled IPv6: <listen_host>0.0.0.0</listen_host> . Example for disabled IPv4: <listen_host>::</listen_host>
+2026.11.11 17:13:43.734387 [ 92 ] {} <Warning> Access(local_directory): File /var/lib/clickhouse/access/users.list doesn't exist
+2026.11.11 17:13:43.734395 [ 92 ] {} <Warning> Access(local_directory): Recovering lists in directory /var/lib/clickhouse/access/
+2026.11.11 17:13:43.736914 [ 92 ] {} <Warning> Context: Linux transparent hugepages are set to "always". Check /sys/kernel/mm/transparent_hugepage/enabled
+2026.11.11 17:13:43.737294 [ 92 ] {} <Warning> Context: Delay accounting is not enabled, OSIOWaitMicroseconds will not be gathered. You can enable it using `sudo sh -c 'echo 1 > /proc/sys/kernel/task_delayacct'` or by using sysctl.
+2026.11.11 17:13:43.903633 [ 92 ] {} <Warning> Application: Listen [0.0.0.0]:8123 failed: Poco::Exception. Code: 1000, e.code() = 98, Net Exception: Address already in use: 0.0.0.0:8123 (version 26.6.8.20004.altinityantalya (altinity build)). If it is an IPv6 or IPv4 address and your host has disabled IPv6 or IPv4, then consider to specify not disabled IPv4 or IPv6 address to listen in <listen_host> element of configuration file. Example for disabled IPv6: <listen_host>0.0.0.0</listen_host> . Example for disabled IPv4: <listen_host>::</listen_host>
+2026.11.11 17:13:43.903689 [ 92 ] {} <Warning> Application: Listen [0.0.0.0]:9000 failed: Poco::Exception. Code: 1000, e.code() = 98, Net Exception: Address already in use: 0.0.0.0:9000 (version 26.6.8.20004.altinityantalya (altinity build)). If it is an IPv6 or IPv4 address and your host has disabled IPv6 or IPv4, then consider to specify not disabled IPv4 or IPv6 address to listen in <listen_host> element of configuration file. Example for disabled IPv6: <listen_host>0.0.0.0</listen_host> . Example for disabled IPv4: <listen_host>::</listen_host>
+2026.11.11 17:13:46.336340 [ 1 ] {} <Warning> Application: Listen [::]:9009 failed: Poco::Exception. Code: 1000, e.code() = 0, DNS error: EAI: Address family for hostname not supported (version 26.6.8.20004.altinityantalya (altinity build)). If it is an IPv6 or IPv4 address and your host has disabled IPv6 or IPv4, then consider to specify not disabled IPv4 or IPv6 address to listen in <listen_host> element of configuration file. Example for disabled IPv6: <listen_host>0.0.0.0</listen_host> . Example for disabled IPv4: <listen_host>::</listen_host>
+2026.11.11 17:13:46.341771 [ 1 ] {} <Warning> Context: Linux transparent hugepages are set to "always". Check /sys/kernel/mm/transparent_hugepage/enabled
+2026.11.11 17:13:46.341862 [ 1 ] {} <Warning> Context: Delay accounting is not enabled, OSIOWaitMicroseconds will not be gathered. You can enable it using `sudo sh -c 'echo 1 > /proc/sys/kernel/task_delayacct'` or by using sysctl.
+2026.11.11 17:13:46.487377 [ 1 ] {} <Warning> Application: Listen [::]:8123 failed: Poco::Exception. Code: 1000, e.code() = 0, DNS error: EAI: Address family for hostname not supported (version 26.6.8.20004.altinityantalya (altinity build)). If it is an IPv6 or IPv4 address and your host has disabled IPv6 or IPv4, then consider to specify not disabled IPv4 or IPv6 address to listen in <listen_host> element of configuration file. Example for disabled IPv6: <listen_host>0.0.0.0</listen_host> . Example for disabled IPv4: <listen_host>::</listen_host>
+2026.11.11 17:13:46.487435 [ 1 ] {} <Warning> Application: Listen [::]:9000 failed: Poco::Exception. Code: 1000, e.code() = 0, DNS error: EAI: Address family for hostname not supported (version 26.6.8.20004.altinityantalya (altinity build)). If it is an IPv6 or IPv4 address and your host has disabled IPv6 or IPv4, then consider to specify not disabled IPv4 or IPv6 address to listen in <listen_host> element of configuration file. Example for disabled IPv6: <listen_host>0.0.0.0</listen_host> . Example for disabled IPv4: <listen_host>::</listen_host>
+2026.11.11 17:38:46.433290 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 17:38:46.433341 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 17:38:46.433367 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 17:38:46.433438 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 17:38:46.433529 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 17:38:46.433657 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 18:28:46.449125 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 18:28:46.449171 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 18:28:46.449193 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 18:28:46.449206 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 18:28:46.449234 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 18:33:46.451176 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 18:33:46.451281 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 18:33:46.451317 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 18:33:46.451348 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 18:33:46.451393 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 18:33:46.451434 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 18:33:46.451481 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 18:33:46.451510 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 18:33:46.451542 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 18:33:46.451627 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 18:33:46.451713 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 18:33:46.451765 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 18:38:46.454234 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 18:38:46.454459 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 18:38:46.454510 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 18:38:46.454544 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 18:38:46.454671 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 18:38:46.454701 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 18:38:46.454713 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 18:38:46.454724 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 18:48:46.456888 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 19:03:46.462368 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 19:03:46.462405 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 19:03:46.462417 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 19:03:46.462434 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 19:03:46.462454 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 19:03:46.462468 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 19:03:46.462474 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 19:03:46.462515 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 19:03:46.462538 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 19:03:46.462549 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 19:03:46.462560 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 19:03:46.462589 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 19:08:46.463260 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 19:08:46.463422 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 19:08:46.463480 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 19:08:46.463548 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 19:08:46.463642 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 19:08:46.463879 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 19:08:46.464041 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 19:08:46.464150 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 19:13:46.463764 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 19:13:46.463893 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 19:13:46.464177 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 19:13:46.464253 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 19:13:46.464379 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 19:18:46.467623 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 19:18:46.467995 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 19:18:46.468131 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 19:18:46.468281 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 19:18:46.468339 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 19:18:46.468375 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 19:18:46.468407 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 19:18:46.468485 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 19:18:46.468515 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 19:18:46.468825 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 19:18:46.468898 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 20:03:46.479016 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 20:03:46.479050 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 20:03:46.479082 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 20:03:46.479103 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 20:03:46.479127 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 20:03:46.479238 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 20:03:46.479340 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 20:03:46.479371 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 20:43:46.495077 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 20:43:46.495162 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 20:43:46.495179 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 20:43:46.495195 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 20:43:46.495281 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 20:43:46.495483 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 20:43:46.495580 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 20:43:46.495612 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 20:43:46.495663 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 20:48:46.497007 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 20:48:46.497044 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 20:48:46.497067 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 20:48:46.497086 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 20:48:46.497108 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 20:48:46.497124 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 20:48:46.497151 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 20:48:46.497158 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 20:58:46.499745 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 21:28:46.518182 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 21:28:46.518234 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 21:28:46.518255 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 21:28:46.518275 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 21:43:46.522848 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 21:43:46.522881 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 21:43:46.522896 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 21:43:46.522940 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 21:43:46.522995 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 21:43:46.523032 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 21:43:46.523061 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 21:53:46.526801 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 21:53:46.527842 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 22:03:46.529420 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 22:03:46.529564 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 22:03:46.529642 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 22:03:46.529717 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 22:03:46.529758 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 22:03:46.529777 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 22:03:46.529827 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 22:03:46.529970 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 22:03:46.530065 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 22:03:46.530152 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 22:28:46.536386 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 22:28:46.536417 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 22:28:46.536434 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 22:28:46.536448 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 22:28:46.536467 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 22:28:46.536483 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 22:28:46.536513 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 22:28:46.536543 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 22:28:46.536668 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 22:28:46.536684 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 22:28:46.536695 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 22:28:46.536791 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 22:28:46.536840 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 22:28:46.536853 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 22:38:46.538382 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 22:38:46.538495 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 22:38:46.538654 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 22:38:46.538682 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 22:38:46.538770 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 22:38:46.538846 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 22:38:46.538867 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 22:38:46.538902 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 22:38:46.538987 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 22:38:46.539006 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 22:38:46.539028 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 22:38:46.539071 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 22:38:46.539164 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 22:38:46.539247 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 22:38:46.539274 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 22:38:46.539295 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 22:38:46.539337 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 23:23:46.551319 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 23:23:46.551378 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 23:28:46.552824 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 23:28:46.552858 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 23:28:46.552866 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 23:28:46.552872 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 23:28:46.552883 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 23:28:46.552887 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 23:28:46.552896 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 23:28:46.552907 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 23:28:46.552914 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 23:28:46.552920 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 23:28:46.552932 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 23:28:46.552942 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 23:43:46.559191 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 23:43:46.559240 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 23:43:46.559317 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 23:43:46.559381 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 23:43:46.559436 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 23:43:46.559481 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 23:43:46.559494 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 23:43:46.559529 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 23:43:46.559587 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 23:43:46.559625 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 23:53:46.564942 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.11 23:53:46.565308 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 00:18:46.571810 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 00:18:46.571933 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 00:18:46.572008 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 00:18:46.572049 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 00:18:46.572073 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 00:18:46.572148 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 00:18:46.572187 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 00:18:46.572239 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 00:18:46.572263 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 00:33:46.575389 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 00:33:46.575575 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 00:33:46.575704 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 00:33:46.575989 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 00:33:46.576188 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 00:33:46.576275 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 00:33:46.576460 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 00:53:46.581430 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 00:53:46.581536 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 00:53:46.581726 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 00:53:46.581739 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 00:53:46.581748 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 00:53:46.581771 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 00:53:46.581877 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 00:58:46.581974 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 01:03:46.584014 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 01:03:46.584036 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 01:03:46.584048 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 01:03:46.584139 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 01:03:46.584193 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 01:03:46.584289 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 01:03:46.584340 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 01:03:46.584378 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 01:13:46.590423 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 01:58:46.603343 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 01:58:46.603488 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 01:58:46.603517 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 01:58:46.603712 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 01:58:46.603768 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 01:58:46.603851 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 02:18:46.608026 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 02:18:46.608188 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 02:18:46.608331 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 02:18:46.608471 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 02:18:46.608556 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 02:18:46.608608 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 02:18:46.608636 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 02:18:46.608761 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 02:18:46.608866 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 02:23:46.609269 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 02:23:46.609300 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 02:23:46.609377 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 02:23:46.609409 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 02:43:46.614776 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 02:58:46.619723 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 03:03:46.622176 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 03:03:46.622227 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 03:03:46.622296 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 03:03:46.622341 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 03:03:46.622413 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 03:28:46.634112 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 03:28:46.634139 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 03:28:46.634188 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 03:33:46.634997 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 03:33:46.635081 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 03:33:46.635110 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 03:53:46.639611 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 03:58:46.641023 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 04:08:46.646989 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 04:08:46.647206 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 04:08:46.647234 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 04:08:46.647257 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 04:08:46.647278 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 04:08:46.647297 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 04:08:46.647434 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 04:08:46.647457 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 04:08:46.647462 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 04:08:46.647473 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 04:08:46.647520 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 04:08:46.647543 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 04:08:46.647577 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 04:08:46.647612 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 04:13:46.648638 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 04:13:46.648693 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 04:13:46.649069 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 04:18:46.652725 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 04:18:46.653338 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 04:28:46.655683 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 04:28:46.655737 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 04:28:46.655797 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 04:28:46.655845 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 04:33:46.656517 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 04:33:46.656691 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 04:33:46.656778 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 04:38:46.658897 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 04:38:46.658977 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 04:38:46.659012 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 04:38:46.659032 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 04:38:46.659056 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 04:38:46.659068 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 04:38:46.659104 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 04:43:46.659900 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 04:53:46.660986 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 04:53:46.661022 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 04:53:46.661110 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 04:53:46.661121 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 04:53:46.661169 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 04:53:46.661285 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 04:58:46.665217 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 05:03:46.665799 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 05:08:46.667403 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 05:08:46.667492 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 05:08:46.667567 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 05:08:46.667614 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 05:08:46.667639 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 05:08:46.667661 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 05:08:46.667706 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 05:58:46.745328 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 05:58:46.745454 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 06:08:46.749675 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 06:08:46.749874 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 06:08:46.749889 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 06:08:46.749902 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 06:08:46.749910 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 06:08:46.749948 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 06:08:46.749993 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 06:08:46.750003 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 06:08:46.750050 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 06:08:46.750077 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 06:08:46.750088 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 06:08:46.750140 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 06:08:46.750304 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 06:13:46.754206 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 06:13:46.754291 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 06:13:46.754318 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 06:13:46.754357 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 06:13:46.754400 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 06:13:46.754421 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 06:13:46.754439 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 06:13:46.754910 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 06:13:46.755085 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 06:13:46.755135 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 06:13:46.755189 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 06:13:46.755213 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 06:13:46.755252 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 06:13:46.755300 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 06:13:46.755432 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 06:18:46.756278 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 06:18:46.756430 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 06:18:46.756518 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 06:18:46.756544 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 06:18:46.756550 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 06:18:46.756579 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 06:18:46.756606 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 06:18:46.756648 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 06:23:46.757410 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 06:23:46.757588 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 06:43:46.763532 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 06:43:46.763575 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 06:43:46.763594 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 06:58:46.768441 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 06:58:46.768836 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 06:58:46.768914 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 06:58:46.768986 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 06:58:46.769003 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 06:58:46.769016 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 06:58:46.769532 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 06:58:46.769611 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 06:58:46.769683 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 06:58:46.769812 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 06:58:46.769948 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 06:58:46.770207 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 07:03:46.772075 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 07:03:46.772190 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 07:03:46.772251 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 07:03:46.772375 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 07:13:46.774376 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 07:13:46.774414 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 07:13:46.774431 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 07:13:46.774458 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 07:13:46.774474 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 07:13:46.774526 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 07:13:46.774646 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 07:13:46.774705 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 07:13:46.774844 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 07:13:46.774903 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 07:13:46.774943 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 07:13:46.774982 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 07:13:46.775028 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 07:13:46.775079 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 07:13:46.775142 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 07:13:46.775166 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 07:23:46.775891 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 08:03:46.787533 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 08:03:46.787730 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 08:03:46.787778 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 08:03:46.787836 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 08:03:46.787936 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 08:03:46.788002 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 08:03:46.788188 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 08:03:46.788281 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 08:43:46.793530 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 08:43:46.793552 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 08:43:46.793564 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 08:43:46.793572 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 08:58:46.796021 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 08:58:46.796252 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 09:03:46.798125 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 09:03:46.798158 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 09:03:46.798269 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 09:03:46.798293 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 09:03:46.798334 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 09:03:46.798389 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 09:03:46.798480 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 09:03:46.798603 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 09:03:46.798724 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 09:03:46.798811 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 09:08:46.798904 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 09:08:46.798975 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 09:08:46.799069 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 09:08:46.799156 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 09:08:46.799192 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 09:08:46.799216 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 09:08:46.799243 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 09:08:46.799273 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 09:08:46.799287 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 09:13:46.800115 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 09:13:46.800306 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 09:53:46.820918 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 09:58:46.822231 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 10:03:46.825675 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 10:03:46.825725 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 10:03:46.825789 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 10:03:46.825826 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 10:03:46.825865 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 10:03:46.825943 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 10:08:46.830964 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 10:13:46.832578 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 10:13:46.832644 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 10:13:46.832696 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 10:13:46.832744 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 10:13:46.832864 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 10:13:46.832937 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 10:13:46.833006 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 10:13:46.833062 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 10:18:46.833810 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 10:18:46.833870 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 10:23:46.835802 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 10:28:46.838212 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 10:28:46.838405 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 10:28:46.838468 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 10:28:46.838528 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 10:28:46.838632 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 10:28:46.838723 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 10:38:46.844367 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 10:38:46.844452 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 10:43:46.849672 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 10:43:46.849746 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 10:48:46.852039 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 10:48:46.852071 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 10:48:46.852146 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 10:48:46.852195 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 10:48:46.852249 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 10:48:46.852272 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 10:53:46.855217 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 10:53:46.855329 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 10:53:46.855369 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 10:53:46.855386 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 10:53:46.855409 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 10:53:46.855463 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 11:03:46.856682 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 11:03:46.856892 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 11:03:46.857157 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 11:13:46.859471 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 11:13:46.859489 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 11:18:46.860609 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 11:28:46.863260 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 11:33:46.865744 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 11:43:46.869454 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 11:43:46.869560 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 11:43:46.869629 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 11:43:46.869688 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 11:43:46.869731 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 11:43:46.869820 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 11:43:46.869846 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 11:43:46.869867 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 11:43:46.869889 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 11:43:46.869907 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 11:43:46.869952 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 11:53:46.874305 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 11:53:46.874718 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 11:58:46.875659 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 11:58:46.875694 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 11:58:46.875721 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 11:58:46.875737 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 11:58:46.875758 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 11:58:46.875820 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 12:03:46.875748 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 12:03:46.875791 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 12:03:46.875826 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 12:03:46.875958 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 12:03:46.876002 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 12:03:46.876120 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 12:03:46.876204 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 12:08:46.879226 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 12:08:46.879467 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 12:08:46.879849 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 12:13:46.880854 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 12:13:46.880900 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 12:13:46.880933 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 12:13:46.880984 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 12:13:46.881037 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 12:13:46.881123 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 12:13:46.881138 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 12:13:46.881170 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 12:13:46.881251 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 12:38:46.890020 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 12:43:46.890415 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 12:43:46.890446 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 12:43:46.890458 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 12:43:46.890531 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 12:43:46.890662 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 12:43:46.890695 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 12:43:46.890702 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 12:43:46.890749 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 12:43:46.890882 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 13:03:46.903815 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 13:03:46.903839 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 13:03:46.903854 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 13:03:46.903867 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 13:03:46.903893 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 13:03:46.903952 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 13:03:46.904080 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 13:03:46.904111 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 13:28:46.919966 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 14:03:46.929353 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 14:03:46.929991 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 14:03:46.930046 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 14:03:46.930069 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 14:28:46.944585 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 14:28:46.944817 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 14:28:46.944915 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 14:53:46.955569 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 14:53:46.955602 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 14:53:46.955622 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 14:53:46.955631 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 14:53:46.955645 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 14:53:46.955692 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 15:08:46.960098 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 15:08:46.960222 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 15:13:46.960575 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 15:13:46.960830 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 15:13:46.960934 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 15:13:46.960971 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 15:33:46.967492 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 15:33:46.967519 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 15:33:46.967568 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 15:33:46.967580 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 15:33:46.967605 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 15:53:46.974800 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 15:53:46.974920 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 15:53:46.974946 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 15:53:46.975177 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 15:53:46.975240 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 15:58:46.976594 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 15:58:46.976633 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 15:58:46.976683 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 15:58:46.976728 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 15:58:46.976789 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 15:58:46.976874 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 15:58:46.976958 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 16:23:46.984177 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 16:23:46.984273 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 16:23:46.984325 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 16:23:46.984346 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 16:28:46.986947 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 16:28:46.987131 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 16:28:46.987173 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 16:28:46.987256 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 16:38:46.988430 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 16:43:46.989026 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 16:43:46.989692 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 16:43:46.989727 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 16:43:46.989781 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 16:43:46.989895 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 16:43:46.989919 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 16:53:46.994650 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 16:53:46.994938 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 16:53:46.995000 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 16:53:46.995162 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 16:53:46.995211 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 16:58:46.996121 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 16:58:46.996347 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 16:58:46.996423 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 16:58:46.996477 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 16:58:46.996597 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 16:58:46.996642 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 16:58:46.996658 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 16:58:46.996674 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 16:58:46.996794 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 16:58:46.996825 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 16:58:46.996874 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 16:58:46.996926 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 16:58:46.996997 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 17:03:46.997078 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 17:03:46.997213 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 17:03:46.997249 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 17:03:46.997275 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 17:08:46.998504 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 17:08:46.998653 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 17:18:46.999564 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 17:18:46.999588 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 17:38:47.003905 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 17:38:47.003942 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 17:38:47.003976 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 17:38:47.004043 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 17:38:47.004132 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 17:38:47.004219 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 17:53:47.009714 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 17:53:47.009779 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 17:53:47.009914 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 17:53:47.009954 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 17:53:47.010014 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 17:53:47.010103 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 17:53:47.010152 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 17:53:47.010220 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 17:58:47.010838 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 17:58:47.010988 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 18:03:47.014256 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 18:08:47.015516 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 18:13:47.016308 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 18:13:47.016370 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 18:13:47.016441 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 18:13:47.016587 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 18:13:47.016779 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 18:23:47.022673 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 18:28:47.023905 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 18:28:47.024093 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 18:28:47.024262 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 18:28:47.024374 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 18:28:47.024434 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 18:28:47.024583 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 18:28:47.024700 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 18:35:50.335592 [ 289 ] {} <Error> TCPHandler: TCPHandler: Code: 516. DB::Exception: Token is invalid. (AUTHENTICATION_FAILED), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x0000000015bb3b10
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x0000000010446698
+2. DB::Exception::Exception(PreformattedMessage&&, int) @ 0x0000000010445f0c
+3. DB::Exception::Exception<>(int, FormatStringHelperImpl<>) @ 0x0000000015bb2414
+4. DB::TCPHandler::receiveHello() @ 0x000000001c02bf18
+5. DB::TCPHandler::runImpl() @ 0x000000001c01acc8
+6. DB::TCPHandler::run() @ 0x000000001c040f48
+7. Poco::Net::TCPServerConnection::start() @ 0x000000002114eb18
+8. Poco::Net::TCPServerDispatcher::run() @ 0x000000002114f10c
+9. Poco::PooledThread::run() @ 0x00000000211086f8
+10. Poco::ThreadImpl::runnableEntry(void*) @ 0x00000000211068f0
+11. ? @ 0x00000000000803c8
+12. ? @ 0x00000000000e9fdc
+ (version 26.6.8.20004.altinityantalya (altinity build))
+2026.11.12 18:35:50.335629 [ 289 ] {} <Error> ServerErrorHandler: Code: 516. DB::Exception: Token is invalid. (AUTHENTICATION_FAILED), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x0000000015bb3b10
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x0000000010446698
+2. DB::Exception::Exception(PreformattedMessage&&, int) @ 0x0000000010445f0c
+3. DB::Exception::Exception<>(int, FormatStringHelperImpl<>) @ 0x0000000015bb2414
+4. DB::TCPHandler::receiveHello() @ 0x000000001c02bf18
+5. DB::TCPHandler::runImpl() @ 0x000000001c01acc8
+6. DB::TCPHandler::run() @ 0x000000001c040f48
+7. Poco::Net::TCPServerConnection::start() @ 0x000000002114eb18
+8. Poco::Net::TCPServerDispatcher::run() @ 0x000000002114f10c
+9. Poco::PooledThread::run() @ 0x00000000211086f8
+10. Poco::ThreadImpl::runnableEntry(void*) @ 0x00000000211068f0
+11. ? @ 0x00000000000803c8
+12. ? @ 0x00000000000e9fdc
+ (version 26.6.8.20004.altinityantalya (altinity build))
+2026.11.12 18:50:33.161536 [ 289 ] {} <Error> TCPHandler: TCPHandler: Code: 516. DB::Exception: Token is invalid. (AUTHENTICATION_FAILED), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x0000000015bb3b10
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x0000000010446698
+2. DB::Exception::Exception(PreformattedMessage&&, int) @ 0x0000000010445f0c
+3. DB::Exception::Exception<>(int, FormatStringHelperImpl<>) @ 0x0000000015bb2414
+4. DB::TCPHandler::receiveHello() @ 0x000000001c02bf18
+5. DB::TCPHandler::runImpl() @ 0x000000001c01acc8
+6. DB::TCPHandler::run() @ 0x000000001c040f48
+7. Poco::Net::TCPServerConnection::start() @ 0x000000002114eb18
+8. Poco::Net::TCPServerDispatcher::run() @ 0x000000002114f10c
+9. Poco::PooledThread::run() @ 0x00000000211086f8
+10. Poco::ThreadImpl::runnableEntry(void*) @ 0x00000000211068f0
+11. ? @ 0x00000000000803c8
+12. ? @ 0x00000000000e9fdc
+ (version 26.6.8.20004.altinityantalya (altinity build))
+2026.11.12 18:50:33.161571 [ 289 ] {} <Error> ServerErrorHandler: Code: 516. DB::Exception: Token is invalid. (AUTHENTICATION_FAILED), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x0000000015bb3b10
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x0000000010446698
+2. DB::Exception::Exception(PreformattedMessage&&, int) @ 0x0000000010445f0c
+3. DB::Exception::Exception<>(int, FormatStringHelperImpl<>) @ 0x0000000015bb2414
+4. DB::TCPHandler::receiveHello() @ 0x000000001c02bf18
+5. DB::TCPHandler::runImpl() @ 0x000000001c01acc8
+6. DB::TCPHandler::run() @ 0x000000001c040f48
+7. Poco::Net::TCPServerConnection::start() @ 0x000000002114eb18
+8. Poco::Net::TCPServerDispatcher::run() @ 0x000000002114f10c
+9. Poco::PooledThread::run() @ 0x00000000211086f8
+10. Poco::ThreadImpl::runnableEntry(void*) @ 0x00000000211068f0
+11. ? @ 0x00000000000803c8
+12. ? @ 0x00000000000e9fdc
+ (version 26.6.8.20004.altinityantalya (altinity build))
+2026.11.12 18:58:47.029070 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 18:58:47.029283 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 18:58:47.029356 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 18:58:47.029424 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 18:58:47.029536 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 18:58:47.029601 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 19:03:47.030990 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 19:03:47.031026 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 19:03:47.031051 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 19:03:47.031069 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 19:03:47.031103 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 19:03:47.031115 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 19:03:47.031132 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 19:03:47.031139 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 19:03:47.031167 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 19:03:47.031194 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 19:03:47.031206 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 19:03:47.031240 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 19:03:47.031268 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 19:03:47.031278 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 19:13:47.033231 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 19:13:47.033285 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 19:13:47.033335 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 19:13:47.033361 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 19:13:47.033371 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 19:13:47.033380 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 19:13:47.033403 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 19:13:47.033420 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 19:13:47.033454 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 19:13:47.033492 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 19:13:47.033503 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 19:13:47.033527 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 19:13:47.033544 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 19:13:47.033600 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 19:13:47.033670 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 19:13:47.033728 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 19:23:47.036265 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 19:33:47.038897 [ 296 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 19:33:47.038958 [ 294 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 20:08:47.063013 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 20:08:47.063272 [ 298 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 20:18:47.064721 [ 297 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 20:18:47.064752 [ 299 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 20:18:47.064768 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 20:18:47.064808 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 20:18:47.064835 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 20:18:47.064870 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 20:18:47.064895 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 20:18:47.064902 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 20:18:47.064911 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 20:18:47.064919 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 20:18:47.064935 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 20:18:47.064959 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 20:18:47.064993 [ 301 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 20:18:47.065001 [ 300 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 20:35:58.880514 [ 370 ] {} <Warning> TokenAuthentication: keycloak: 'expected_typ' is not configured. The JWT 'typ' header will not be enforced; ID tokens / refresh JWTs / internal-profile JWTs from the same IdP can be presented as access tokens. RFC 8725 §3.11 / RFC 9068 recommend setting 'expected_typ' (commonly 'at+jwt' for OAuth 2.0 access tokens) to prevent cross-token-class substitution.
+2026.11.12 20:35:58.882701 [ 370 ] {} <Warning> Application: Listen [::]:8123 failed: Poco::Exception. Code: 1000, e.code() = 0, DNS error: EAI: Address family for hostname not supported (version 26.6.8.20004.altinityantalya (altinity build)). If it is an IPv6 or IPv4 address and your host has disabled IPv6 or IPv4, then consider to specify not disabled IPv4 or IPv6 address to listen in <listen_host> element of configuration file. Example for disabled IPv6: <listen_host>0.0.0.0</listen_host> . Example for disabled IPv4: <listen_host>::</listen_host>
+2026.11.12 20:35:58.882821 [ 370 ] {} <Warning> Application: Listen [::]:9000 failed: Poco::Exception. Code: 1000, e.code() = 0, DNS error: EAI: Address family for hostname not supported (version 26.6.8.20004.altinityantalya (altinity build)). If it is an IPv6 or IPv4 address and your host has disabled IPv6 or IPv4, then consider to specify not disabled IPv4 or IPv6 address to listen in <listen_host> element of configuration file. Example for disabled IPv6: <listen_host>0.0.0.0</listen_host> . Example for disabled IPv4: <listen_host>::</listen_host>
+2026.11.12 20:35:58.882975 [ 370 ] {} <Warning> Application: Listen [::]:9009 failed: Poco::Exception. Code: 1000, e.code() = 0, DNS error: EAI: Address family for hostname not supported (version 26.6.8.20004.altinityantalya (altinity build)). If it is an IPv6 or IPv4 address and your host has disabled IPv6 or IPv4, then consider to specify not disabled IPv4 or IPv6 address to listen in <listen_host> element of configuration file. Example for disabled IPv6: <listen_host>0.0.0.0</listen_host> . Example for disabled IPv4: <listen_host>::</listen_host>
+2026.11.12 20:37:16.758005 [ 1 ] {} <Warning> TokenAuthentication: keycloak: 'expected_typ' is not configured. The JWT 'typ' header will not be enforced; ID tokens / refresh JWTs / internal-profile JWTs from the same IdP can be presented as access tokens. RFC 8725 §3.11 / RFC 9068 recommend setting 'expected_typ' (commonly 'at+jwt' for OAuth 2.0 access tokens) to prevent cross-token-class substitution.
+2026.11.12 20:37:16.758940 [ 1 ] {} <Warning> Application: Listen [::]:9009 failed: Poco::Exception. Code: 1000, e.code() = 0, DNS error: EAI: Address family for hostname not supported (version 26.6.8.20004.altinityantalya (altinity build)). If it is an IPv6 or IPv4 address and your host has disabled IPv6 or IPv4, then consider to specify not disabled IPv4 or IPv6 address to listen in <listen_host> element of configuration file. Example for disabled IPv6: <listen_host>0.0.0.0</listen_host> . Example for disabled IPv4: <listen_host>::</listen_host>
+2026.11.12 20:37:16.763478 [ 1 ] {} <Warning> Context: Linux transparent hugepages are set to "always". Check /sys/kernel/mm/transparent_hugepage/enabled
+2026.11.12 20:37:16.763607 [ 1 ] {} <Warning> Context: Delay accounting is not enabled, OSIOWaitMicroseconds will not be gathered. You can enable it using `sudo sh -c 'echo 1 > /proc/sys/kernel/task_delayacct'` or by using sysctl.
+2026.11.12 20:37:56.930650 [ 110 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 14803086905279456850, example log_name=MergeTreeData::loadOutdatedDataParts
+2026.11.12 20:37:56.934491 [ 109 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 14803086905279456850, example log_name=MergeTreeData::loadOutdatedDataParts
+2026.11.12 20:37:57.001826 [ 109 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 14803086905279456850, example log_name=MergeTreeData::loadOutdatedDataParts
+2026.11.12 20:37:57.393444 [ 110 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 14803086905279456850, example log_name=MergeTreeData::loadOutdatedDataParts
+2026.11.12 20:37:57.699255 [ 1 ] {} <Warning> Application: Listen [::]:8123 failed: Poco::Exception. Code: 1000, e.code() = 0, DNS error: EAI: Address family for hostname not supported (version 26.6.8.20004.altinityantalya (altinity build)). If it is an IPv6 or IPv4 address and your host has disabled IPv6 or IPv4, then consider to specify not disabled IPv4 or IPv6 address to listen in <listen_host> element of configuration file. Example for disabled IPv6: <listen_host>0.0.0.0</listen_host> . Example for disabled IPv4: <listen_host>::</listen_host>
+2026.11.12 20:37:57.699415 [ 1 ] {} <Warning> Application: Listen [::]:9000 failed: Poco::Exception. Code: 1000, e.code() = 0, DNS error: EAI: Address family for hostname not supported (version 26.6.8.20004.altinityantalya (altinity build)). If it is an IPv6 or IPv4 address and your host has disabled IPv6 or IPv4, then consider to specify not disabled IPv4 or IPv6 address to listen in <listen_host> element of configuration file. Example for disabled IPv6: <listen_host>0.0.0.0</listen_host> . Example for disabled IPv4: <listen_host>::</listen_host>
+2026.11.12 20:39:44.337815 [ 99 ] {} <Error> TCPHandler: TCPHandler: Code: 516. DB::Exception: Token is invalid. (AUTHENTICATION_FAILED), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x0000000015bb3b10
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x0000000010446698
+2. DB::Exception::Exception(PreformattedMessage&&, int) @ 0x0000000010445f0c
+3. DB::Exception::Exception<>(int, FormatStringHelperImpl<>) @ 0x0000000015bb2414
+4. DB::TCPHandler::receiveHello() @ 0x000000001c02bf18
+5. DB::TCPHandler::runImpl() @ 0x000000001c01acc8
+6. DB::TCPHandler::run() @ 0x000000001c040f48
+7. Poco::Net::TCPServerConnection::start() @ 0x000000002114eb18
+8. Poco::Net::TCPServerDispatcher::run() @ 0x000000002114f10c
+9. Poco::PooledThread::run() @ 0x00000000211086f8
+10. Poco::ThreadImpl::runnableEntry(void*) @ 0x00000000211068f0
+11. ? @ 0x00000000000803c8
+12. ? @ 0x00000000000e9fdc
+ (version 26.6.8.20004.altinityantalya (altinity build))
+2026.11.12 20:39:44.337853 [ 99 ] {} <Error> ServerErrorHandler: Code: 516. DB::Exception: Token is invalid. (AUTHENTICATION_FAILED), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x0000000015bb3b10
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x0000000010446698
+2. DB::Exception::Exception(PreformattedMessage&&, int) @ 0x0000000010445f0c
+3. DB::Exception::Exception<>(int, FormatStringHelperImpl<>) @ 0x0000000015bb2414
+4. DB::TCPHandler::receiveHello() @ 0x000000001c02bf18
+5. DB::TCPHandler::runImpl() @ 0x000000001c01acc8
+6. DB::TCPHandler::run() @ 0x000000001c040f48
+7. Poco::Net::TCPServerConnection::start() @ 0x000000002114eb18
+8. Poco::Net::TCPServerDispatcher::run() @ 0x000000002114f10c
+9. Poco::PooledThread::run() @ 0x00000000211086f8
+10. Poco::ThreadImpl::runnableEntry(void*) @ 0x00000000211068f0
+11. ? @ 0x00000000000803c8
+12. ? @ 0x00000000000e9fdc
+ (version 26.6.8.20004.altinityantalya (altinity build))
+2026.11.12 20:40:30.263644 [ 99 ] {} <Error> TCPHandler: TCPHandler: Code: 516. DB::Exception: Token is invalid. (AUTHENTICATION_FAILED), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x0000000015bb3b10
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x0000000010446698
+2. DB::Exception::Exception(PreformattedMessage&&, int) @ 0x0000000010445f0c
+3. DB::Exception::Exception<>(int, FormatStringHelperImpl<>) @ 0x0000000015bb2414
+4. DB::TCPHandler::receiveHello() @ 0x000000001c02bf18
+5. DB::TCPHandler::runImpl() @ 0x000000001c01acc8
+6. DB::TCPHandler::run() @ 0x000000001c040f48
+7. Poco::Net::TCPServerConnection::start() @ 0x000000002114eb18
+8. Poco::Net::TCPServerDispatcher::run() @ 0x000000002114f10c
+9. Poco::PooledThread::run() @ 0x00000000211086f8
+10. Poco::ThreadImpl::runnableEntry(void*) @ 0x00000000211068f0
+11. ? @ 0x00000000000803c8
+12. ? @ 0x00000000000e9fdc
+ (version 26.6.8.20004.altinityantalya (altinity build))
+2026.11.12 20:40:30.263691 [ 99 ] {} <Error> ServerErrorHandler: Code: 516. DB::Exception: Token is invalid. (AUTHENTICATION_FAILED), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x0000000015bb3b10
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x0000000010446698
+2. DB::Exception::Exception(PreformattedMessage&&, int) @ 0x0000000010445f0c
+3. DB::Exception::Exception<>(int, FormatStringHelperImpl<>) @ 0x0000000015bb2414
+4. DB::TCPHandler::receiveHello() @ 0x000000001c02bf18
+5. DB::TCPHandler::runImpl() @ 0x000000001c01acc8
+6. DB::TCPHandler::run() @ 0x000000001c040f48
+7. Poco::Net::TCPServerConnection::start() @ 0x000000002114eb18
+8. Poco::Net::TCPServerDispatcher::run() @ 0x000000002114f10c
+9. Poco::PooledThread::run() @ 0x00000000211086f8
+10. Poco::ThreadImpl::runnableEntry(void*) @ 0x00000000211068f0
+11. ? @ 0x00000000000803c8
+12. ? @ 0x00000000000e9fdc
+ (version 26.6.8.20004.altinityantalya (altinity build))
+2026.11.12 20:47:56.932016 [ 110 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 20:47:56.932071 [ 107 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 20:47:56.932078 [ 111 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 20:47:56.932122 [ 110 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 20:47:56.933893 [ 110 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 21:02:56.933989 [ 112 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 21:02:56.934057 [ 111 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 21:02:56.934104 [ 106 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 21:02:56.934164 [ 107 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 21:12:56.937941 [ 106 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 21:12:56.937967 [ 112 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 21:12:56.938235 [ 109 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 21:17:56.938646 [ 107 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 21:17:56.938713 [ 106 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 21:17:56.938773 [ 110 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 21:17:56.938843 [ 112 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 21:22:56.939709 [ 111 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 21:47:56.951363 [ 109 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 21:47:56.951484 [ 106 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 21:47:56.951550 [ 111 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 21:47:56.951564 [ 111 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 21:47:56.951574 [ 106 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 21:52:56.952692 [ 110 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 22:02:56.959010 [ 109 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 22:07:56.960916 [ 110 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 22:07:56.961041 [ 110 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 22:07:56.961218 [ 112 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 22:07:56.961257 [ 107 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 22:12:56.961840 [ 110 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 22:42:56.975178 [ 112 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 22:42:56.975266 [ 106 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 22:42:56.975313 [ 106 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 22:42:56.975335 [ 106 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 22:42:56.975350 [ 106 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 22:42:56.975425 [ 112 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 22:42:56.975459 [ 110 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 22:42:56.975483 [ 112 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 22:42:56.975511 [ 107 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 22:42:56.975523 [ 112 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 22:42:56.975539 [ 107 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 22:42:56.975563 [ 110 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 22:42:56.975586 [ 110 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 22:52:56.978984 [ 107 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics
+2026.11.12 23:02:56.981528 [ 103 ] {} <Warning> BackgroundSchedulePool/BgSchPool: Temporarily pause scheduling of tasks with id 5306914213458145806, example log_name=MergeTreeData::refreshStatistics

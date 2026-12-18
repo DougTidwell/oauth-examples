@@ -52,7 +52,7 @@ services:
       retries: 20
 
   clickhouse:
-    image: altinityinfra/clickhouse-server:1784-26.3.10.20001.altinityantalya
+    image: altinity/clickhouse-server:26.6.8.20004.altinityantalya
     ports:
       - "8123:8123"
       - "9000:9000"
@@ -68,6 +68,7 @@ services:
       - ./clickhouse/01_create_tables.sh:/docker-entrypoint-initdb.d/01_create_tables.sh:ro
       - ./clickhouse/02_load_data.sh:/docker-entrypoint-initdb.d/02_load_data.sh:ro
       - ./clickhouse/orders_raw.csv:/docker-entrypoint-initdb.d/orders_raw.csv:ro
+      - ./clickhouse/cas_disk.xml:/etc/clickhouse-server/config.d/cas_disk.xml:rw
     mem_limit: 4000M
     cpus: 2.0
     depends_on:
@@ -78,7 +79,7 @@ services:
 
   grafana:
     profiles: ["grafana"]
-    image: ${GRAFANA_IMAGE:-grafana/grafana:12.0.2}
+    image: ${GRAFANA_IMAGE:-grafana/grafana:13.2}
     environment:
       - GF_SERVER_ROOT_URL=${GRAFANA_HOST}
       - GF_AUTH_GENERIC_OAUTH_ENABLED=true
@@ -99,7 +100,7 @@ services:
       # After signing out of Grafana the user lands back on Grafana's login screen.
       - GF_AUTH_SIGNOUT_REDIRECT_URL=${KEYCLOAK_HOST}/realms/grafana/protocol/openid-connect/logout?client_id=grafana-client&post_logout_redirect_uri=${GRAFANA_HOST}
       - GF_PLUGINS_ALLOW_LOADING_UNSIGNED_PLUGINS=vertamedia-clickhouse-datasource
-      - GF_INSTALL_PLUGINS=https://github.com/Altinity/clickhouse-grafana/releases/download/v3.3.0/vertamedia-clickhouse-datasource-3.3.0.zip;vertamedia-clickhouse-datasource
+      - GF_INSTALL_PLUGINS=https://github.com/Altinity/clickhouse-grafana/releases/download/v3.5.0/vertamedia-clickhouse-datasource-3.5.0.zip;vertamedia-clickhouse-datasource
       - GF_AUTH_DISABLE_LOGIN_FORM=false
       # ── Branding ──────────────────────────────────────────────────────────────
       - GF_APP_TITLE=Altinity Antalya OAuth Demo
@@ -160,7 +161,7 @@ services:
 
   mcp:
     profiles: ["mcp"]
-    image: ghcr.io/altinity/altinity-mcp:1.6.0
+    image: ghcr.io/altinity/altinity-mcp:1.7.1
     command: ["--config", "/etc/mcp/config.yaml"]
     volumes:
       - ./mcp/config.yaml:/etc/mcp/config.yaml:ro

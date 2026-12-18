@@ -1,0 +1,4 @@
+<clickhouse>
+    <enable_token_auth>1</enable_token_auth>
+    <enable_token_forwarding>1</enable_token_forwarding>
+</clickhouse>

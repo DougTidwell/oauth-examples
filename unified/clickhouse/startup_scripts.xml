@@ -47,6 +47,9 @@
             <query>GRANT SELECT ON raw.* TO clickhouse_admins</query>
         </scripts>
         <scripts>
+            <query>GRANT SELECT, CREATE DATABASE, CREATE TABLE, CREATE VIEW, CREATE DICTIONARY ON glue_db.* TO clickhouse_admins</query>
+        </scripts>
+        <scripts>
             <query>GRANT SELECT ON system.query_log TO clickhouse_admins</query>
         </scripts>
         <scripts>

@@ -1,0 +1,182 @@
+services:
+
+  # ── Core: always starts ──────────────────────────────────────────────────────
+  #
+  # Start everything:          docker compose --profile grafana --profile webapp --profile mcp up
+  # Grafana example only:      docker compose --profile grafana up
+  # Web app example only:      docker compose --profile webapp up
+  # MCP example only:          docker compose --profile mcp up
+  # Just Keycloak + ClickHouse: docker compose up
+  #
+  # Copy .env.example to .env and fill in your values before starting.
+
+  # ── Init: expand templates before other services start ───────────────────────
+
+  init-config:
+    image: alpine:latest
+    env_file: .env
+    entrypoint:
+      - /bin/sh
+      - -c
+      - |
+        apk add --no-cache gettext > /dev/null
+        envsubst < /templates/grafana-realm.json.template > /output/keycloak/grafana-realm.json
+        envsubst < /templates/config.yaml.template        > /output/mcp/config.yaml
+        echo "Templates expanded OK"
+    volumes:
+      - ./keycloak/grafana-realm.json.template:/templates/grafana-realm.json.template:ro
+      - ./mcp/config.yaml.template:/templates/config.yaml.template:ro
+      - keycloak-import:/output/keycloak
+      - mcp-config:/output/mcp
+    restart: "no"
+
+  keycloak:
+    image: keycloak/keycloak:26.3
+    command: >
+      start-dev --import-realm
+      --hostname=${KEYCLOAK_HOST}
+      --proxy-headers=xforwarded
+      --http-enabled=true
+    environment:
+      KC_BOOTSTRAP_ADMIN_USERNAME: ${KC_ADMIN_USER}
+      KC_BOOTSTRAP_ADMIN_PASSWORD: ${KC_ADMIN_PASSWORD}
+    volumes:
+      - keycloak-import:/opt/keycloak/data/import
+      - ./keycloak/themes/altinity:/opt/keycloak/themes/altinity:ro
+    ports:
+      - "8080:8080"
+    depends_on:
+      init-config:
+        condition: service_completed_successfully
+    healthcheck:
+      test: ["CMD", "sh", "-c", "exec 3<>/dev/tcp/localhost/8080"]
+      interval: 5s
+      timeout: 30s
+      retries: 20
+
+  clickhouse:
+    image: altinityinfra/clickhouse-server:1784-26.3.10.20001.altinityantalya
+    ports:
+      - "8123:8123"
+      - "9000:9000"
+    volumes:
+      - ./clickhouse/clickhouse-low-ram-config.xml:/etc/clickhouse-server/config.d/clickhouse-low-ram-config.xml:ro
+      - ./clickhouse/clickhouse-low-ram-user-profile.xml:/etc/clickhouse-server/users.d/clickhouse-low-ram-user-profile.xml:ro
+      - ./clickhouse/startup_scripts.xml:/etc/clickhouse-server/config.d/startup_scripts.xml:ro
+      - ./clickhouse/processor_directory.xml:/etc/clickhouse-server/config.d/processor_directory.xml:ro
+      - ./clickhouse/session-log.xml:/etc/clickhouse-server/config.d/session-log.xml:ro
+      - ./clickhouse/sql_browser/sql.html:/var/lib/clickhouse/user_files/sql.html:rw
+      - ./clickhouse/sql_browser/sql-config.json:/var/lib/clickhouse/user_files/sql-config.json:rw
+      - ./clickhouse/sql_browser/sql-browser-handler.xml:/etc/clickhouse-server/config.d/sql-browser-handler.xml:ro
+      - ./clickhouse/01_create_tables.sh:/docker-entrypoint-initdb.d/01_create_tables.sh:ro
+      - ./clickhouse/02_load_data.sh:/docker-entrypoint-initdb.d/02_load_data.sh:ro
+      - ./clickhouse/orders_raw.csv:/docker-entrypoint-initdb.d/orders_raw.csv:ro
+    mem_limit: 4000M
+    cpus: 2.0
+    depends_on:
+      keycloak:
+        condition: service_healthy
+
+  # ── Example 1: Grafana dashboards ────────────────────────────────────────────
+
+  grafana:
+    profiles: ["grafana"]
+    image: ${GRAFANA_IMAGE:-grafana/grafana:12.0.2}
+    environment:
+      - GF_SERVER_ROOT_URL=${GRAFANA_HOST}
+      - GF_AUTH_GENERIC_OAUTH_ENABLED=true
+      - GF_AUTH_GENERIC_OAUTH_NAME=Keycloak
+      - GF_AUTH_GENERIC_OAUTH_ALLOW_SIGN_UP=true
+      - GF_AUTH_GENERIC_OAUTH_USE_REFRESH_TOKEN=true
+      - GF_AUTH_GENERIC_OAUTH_CLIENT_ID=grafana-client
+      - GF_AUTH_GENERIC_OAUTH_CLIENT_SECRET=${GRAFANA_CLIENT_SECRET}
+      - GF_AUTH_GENERIC_OAUTH_SCOPES=openid profile email
+      - GF_AUTH_GENERIC_OAUTH_AUTH_URL=${KEYCLOAK_HOST}/realms/grafana/protocol/openid-connect/auth
+      - GF_AUTH_GENERIC_OAUTH_TOKEN_URL=${KEYCLOAK_HOST}/realms/grafana/protocol/openid-connect/token
+      - GF_AUTH_GENERIC_OAUTH_API_URL=${KEYCLOAK_HOST}/realms/grafana/protocol/openid-connect/userinfo
+      - GF_AUTH_GENERIC_OAUTH_ROLE_ATTRIBUTE_PATH=contains(groups[*], 'grafana-admins') && 'Admin' || contains(groups[*], 'grafana-editors') && 'Editor' || 'Viewer'
+      - GF_AUTH_GENERIC_OAUTH_ROLE_ATTRIBUTE_STRICT=true
+      # Disabled so unauthenticated visitors hit the Grafana login screen rather than browsing as anonymous Viewer.
+      - GF_AUTH_ANONYMOUS_ENABLED=false
+      # Propagate Grafana logout to Keycloak so the SSO session is fully cleared.
+      # After signing out of Grafana the user lands back on Grafana's login screen.
+      - GF_AUTH_SIGNOUT_REDIRECT_URL=${KEYCLOAK_HOST}/realms/grafana/protocol/openid-connect/logout?client_id=grafana-client&post_logout_redirect_uri=${GRAFANA_HOST}
+      - GF_PLUGINS_ALLOW_LOADING_UNSIGNED_PLUGINS=vertamedia-clickhouse-datasource
+      - GF_INSTALL_PLUGINS=https://github.com/Altinity/clickhouse-grafana/releases/download/v3.3.0/vertamedia-clickhouse-datasource-3.3.0.zip;vertamedia-clickhouse-datasource
+      - GF_AUTH_DISABLE_LOGIN_FORM=false
+      # ── Branding ──────────────────────────────────────────────────────────────
+      - GF_APP_TITLE=Altinity Antalya OAuth Demo
+      # Custom login background: place image at grafana/public/img/altinity-bg.png
+      # and uncomment the volume mount and line below.
+      - GF_AUTH_LOGIN_BACKGROUND_IMAGE=img/altinity-bg.png
+    volumes:
+      - ./grafana/provisioning:/etc/grafana/provisioning:ro
+      - ./grafana/public/img/altinity-bg.png:/usr/share/grafana/public/img/altinity-bg.png:ro
+    ports:
+      - "3000:3000"
+    depends_on:
+      keycloak:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-sf", "http://localhost:3000/api/health"]
+      interval: 10s
+      timeout: 10s
+      retries: 30
+      start_period: 90s
+
+  grafana-setup:
+    profiles: ["grafana"]
+    image: alpine:latest
+    entrypoint: ["/bin/sh", "-c", "sh /setup/setup_permissions.sh"]
+    volumes:
+      - ./grafana/setup_permissions.sh:/setup/setup_permissions.sh:ro
+    depends_on:
+      grafana:
+        condition: service_healthy
+    restart: "no"
+
+  # ── Example 2: Web application ───────────────────────────────────────────────
+
+  webapp:
+    profiles: ["webapp"]
+    build: webapp
+    environment:
+      - FLASK_SECRET=${FLASK_SECRET}
+      - KEYCLOAK_INTERNAL_URL=http://keycloak:8080
+      - KEYCLOAK_EXTERNAL_URL=${KEYCLOAK_HOST}
+      - KEYCLOAK_REALM=grafana
+      - OAUTH_CLIENT_ID=webapp-client
+      - OAUTH_CLIENT_SECRET=${WEBAPP_CLIENT_SECRET}
+      # Redirect URI must be reachable from the browser, not from inside Docker
+      - OAUTH_REDIRECT_URI=${WEBAPP_HOST}/callback
+      # ClickHouse is reachable inside Docker by service name
+      - CLICKHOUSE_URL=http://clickhouse:8123
+    ports:
+      - "5001:5000"
+    depends_on:
+      keycloak:
+        condition: service_healthy
+      clickhouse:
+        condition: service_started
+
+  # ── Example 3: MCP server for LLM access ─────────────────────────────────────
+
+  mcp:
+    profiles: ["mcp"]
+    image: ghcr.io/altinity/altinity-mcp:1.6.0
+    command: ["--config", "/etc/mcp/config.yaml"]
+    volumes:
+      - mcp-config:/etc/mcp:ro
+    ports:
+      - "8081:8081"
+    depends_on:
+      init-config:
+        condition: service_completed_successfully
+      keycloak:
+        condition: service_healthy
+      clickhouse:
+        condition: service_started
+
+volumes:
+  keycloak-import:
+  mcp-config:

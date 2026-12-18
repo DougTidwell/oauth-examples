@@ -1,0 +1,170 @@
+[
+    {
+        "id": "allowed-client-templates",
+        "helpText": "When present, it allows to specify whitelist of client scopes, which will be allowed in representation of registered (or updated) client",
+        "properties": [
+            {
+                "name": "allowed-client-scopes",
+                "label": "allowed-client-scopes.label",
+                "helpText": "allowed-client-scopes.tooltip",
+                "type": "MultivaluedList",
+                "options": [
+                    "roles",
+                    "basic",
+                    "address",
+                    "offline_access",
+                    "phone",
+                    "role_list",
+                    "email",
+                    "acr",
+                    "saml_organization",
+                    "web-origins",
+                    "microprofile-jwt",
+                    "profile",
+                    "service_account",
+                    "organization",
+                    "openid"
+                ],
+                "secret": false,
+                "required": false,
+                "readOnly": false
+            },
+            {
+                "name": "allow-default-scopes",
+                "label": "allow-default-scopes.label",
+                "helpText": "allow-default-scopes.tooltip",
+                "type": "boolean",
+                "defaultValue": true,
+                "secret": false,
+                "required": false,
+                "readOnly": false
+            }
+        ],
+        "metadata": {}
+    },
+    {
+        "id": "client-disabled",
+        "helpText": "When present, then newly registered client will be disabled and admin needs to manually enable them",
+        "properties": [],
+        "metadata": {}
+    },
+    {
+        "id": "scope",
+        "helpText": "When present, then newly registered client won't have full scope allowed",
+        "properties": [],
+        "metadata": {}
+    },
+    {
+        "id": "max-clients",
+        "helpText": "When present, then it won't be allowed to register new client if count of existing clients in realm is same or bigger than configured limit",
+        "properties": [
+            {
+                "name": "max-clients",
+                "label": "max-clients.label",
+                "helpText": "max-clients.tooltip",
+                "type": "String",
+                "defaultValue": "200",
+                "secret": false,
+                "required": false,
+                "readOnly": false
+            }
+        ],
+        "metadata": {}
+    },
+    {
+        "id": "allowed-protocol-mappers",
+        "helpText": "When present, it allows to specify whitelist of protocol mapper types, which will be allowed in representation of registered (or updated) client",
+        "properties": [
+            {
+                "name": "allowed-protocol-mapper-types",
+                "label": "allowed-protocol-mappers.label",
+                "helpText": "allowed-protocol-mappers.tooltip",
+                "type": "MultivaluedList",
+                "options": [
+                    "oidc-claims-param-token-mapper",
+                    "oidc-usermodel-realm-role-mapper",
+                    "saml-user-attribute-nameid-mapper",
+                    "oidc-claims-param-value-idtoken-mapper",
+                    "oidc-usersessionmodel-note-mapper",
+                    "oidc-sub-mapper",
+                    "oidc-address-mapper",
+                    "oidc-organization-membership-mapper",
+                    "saml-audience-resolve-mapper",
+                    "saml-organization-membership-mapper",
+                    "oidc-usermodel-client-role-mapper",
+                    "saml-user-session-note-mapper",
+                    "oidc-role-name-mapper",
+                    "oidc-usermodel-property-mapper",
+                    "oidc-acr-mapper",
+                    "saml-audience-mapper",
+                    "saml-group-membership-mapper",
+                    "docker-v2-allow-all-mapper",
+                    "oidc-hardcoded-role-mapper",
+                    "oidc-nonce-backwards-compatible-mapper",
+                    "oidc-hardcoded-claim-mapper",
+                    "oidc-sha256-pairwise-sub-mapper",
+                    "saml-role-name-mapper",
+                    "oidc-amr-mapper",
+                    "saml-user-property-mapper",
+                    "saml-role-list-mapper",
+                    "oidc-full-name-mapper",
+                    "oidc-allowed-origins-mapper",
+                    "oidc-audience-mapper",
+                    "oidc-session-state-mapper",
+                    "oidc-usermodel-attribute-mapper",
+                    "saml-hardcode-attribute-mapper",
+                    "oidc-group-membership-mapper",
+                    "saml-user-attribute-mapper",
+                    "saml-hardcode-role-mapper",
+                    "oidc-audience-resolve-mapper"
+                ],
+                "secret": false,
+                "required": false,
+                "readOnly": false
+            }
+        ],
+        "metadata": {}
+    },
+    {
+        "id": "trusted-hosts",
+        "helpText": "Allows to specify from which hosts is user able to register and which redirect URIs can client use in it's configuration",
+        "properties": [
+            {
+                "name": "trusted-hosts",
+                "label": "trusted-hosts.label",
+                "helpText": "trusted-hosts.tooltip",
+                "type": "MultivaluedString",
+                "secret": false,
+                "required": false,
+                "readOnly": false
+            },
+            {
+                "name": "host-sending-registration-request-must-match",
+                "label": "host-sending-registration-request-must-match.label",
+                "helpText": "host-sending-registration-request-must-match.tooltip",
+                "type": "boolean",
+                "defaultValue": "true",
+                "secret": false,
+                "required": false,
+                "readOnly": false
+            },
+            {
+                "name": "client-uris-must-match",
+                "label": "client-uris-must-match.label",
+                "helpText": "client-uris-must-match.tooltip",
+                "type": "boolean",
+                "defaultValue": "true",
+                "secret": false,
+                "required": false,
+                "readOnly": false
+            }
+        ],
+        "metadata": {}
+    },
+    {
+        "id": "consent-required",
+        "helpText": "When present, then newly registered client will always have 'consentRequired' switch enabled",
+        "properties": [],
+        "metadata": {}
+    }
+]
